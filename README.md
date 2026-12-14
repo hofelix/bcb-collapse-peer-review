@@ -1,0 +1,38 @@
+# Six-grade collapse appearance classification from partial point clouds
+
+**Peer review package · v1.0.0-rc.1**  
+[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/BCB-R020-review-v1.0.0-rc.1.zip) · [View the ZIP on GitHub](BCB-R020-review-v1.0.0-rc.1.zip)
+
+This package accompanies *From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family*. It links results from partial scans to recorded grades and, for two examples, to the complete geometry and actual model inputs. The archive contains the research files and verification code only.
+
+**Archive SHA-256**  
+`6689edc970e868eb109717af94a8003f26b72b91aa220de37b077c52b1c66249`
+
+## How to verify the results
+
+Download the named ZIP above, extract it into a writable folder and open that folder. The archive opens directly at `verify.py`. The reference environment used Python 3.13.9 on Windows. In a fresh Python environment run
+
+```sh
+python -m pip install -r requirements.txt
+python -I -B verify.py
+```
+
+The script checks the file hashes, reconstructs six input tensors and checks 180 predictions for two G2 examples. It then recomputes 18 CSV result tables from recorded predictions and counts in a temporary directory. A successful run ends with `PASS: all 18 regenerated tables match byte for byte.` The calculation requires no GPU. See the README inside the ZIP for the data dictionary, environment and optional plotting commands.
+
+## Where to look in the extracted ZIP
+
+| Manuscript | File | Check |
+|---|---|---|
+| Figure 12b–c | `tables/case_predictions.csv`, `case_assets.csv`, `cases/` | Compare the two G2 examples, job_000390 and job_000811, across all three surveys. |
+| Table 11 and Figure 13 | `tables/paired_dev_test.csv`, `dev_cells.csv` | Use the development-set column for DEV173. |
+| Table 12 and Figure 14 | `tables/test_pairs.csv` | For PointNet and TLS, the mean paired change in macro-F1 is +5.01 percentage points (sample SD 11.74). |
+| Figure 15 | `tables/test_recall_change.csv` | For PointNet and UAV_SERPENTINE, G1 recall rose by 39.13 percentage points and G2 recall fell by 50.00. |
+| Candidate selection | `tables/candidate_retention.csv` | Training used all 2,585 candidates. The filter analysis was retrospective. |
+
+Compare H+U (human and candidate labels) with H (human labels) within each seed (21, 42 and 87) before averaging. All differences are H+U minus H. The tables reflect one simulated building family. These checks do not rerun the simulations or train new models. Full-corpus scans, trained weights, raw grading histories and the simulation environment are excluded.
+
+This pre-release is available for verification. No additional reuse licence is granted.
+
+## 繁體中文查核說明
+
+下載頁首指定的 50 檔 ZIP，解壓縮後進入含有 `verify.py` 的目錄，按上述指令執行。程式會查核兩個案例的六組輸入及 180 筆預測，並從既有紀錄重算 18 張 CSV 結果表。圖 13 至 15 的差值均以 H+U 減 H，先依種子配對，再取平均。本版本供審查核對，僅含可公開的研究成果與驗證程式。

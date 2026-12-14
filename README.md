@@ -1,7 +1,7 @@
 # Six-grade collapse appearance classification from partial point clouds
 
 **Peer review package · v1.0.0-rc.2**  
-[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/BCB-R020-review-v1.0.0-rc.2.zip) · [View the ZIP on GitHub](BCB-R020-review-v1.0.0-rc.2.zip)
+[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/BCB-R020-review-v1.0.0-rc.2.zip) · [View the ZIP on GitHub](BCB-R020-review-v1.0.0-rc.2.zip) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25205140)
 
 This package accompanies *From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family*. It links results from partial scans to recorded grades and, for two examples, to the complete geometry and actual model inputs. The archive contains the research files and verification code only.
 
@@ -25,9 +25,14 @@ The script checks the file hashes, reconstructs six input tensors and checks 180
 |---|---|---|
 | Figure 12b–c | `tables/case_predictions.csv`, `case_assets.csv`, `cases/` | Compare the two G2 examples, job_000390 and job_000811, across all three surveys. |
 | Table 11 and Figure 13 | `tables/paired_dev_test.csv`, `dev_cells.csv` | Use the development-set column for DEV173. |
-| Table 12 and Figure 14 | `tables/test_pairs.csv` | For PointNet and TLS, the mean paired change in macro-F1 is +5.01 percentage points (sample SD 11.74). |
+| Table 12 | `tables/test_pairs.csv` | For PointNet with `UAV_SERPENTINE`, the mean paired change in Macro-F1 is −13.93 percentage points (sample SD 13.47). |
+| Section 5.6.2, Figure 14 and Table S8-2 | `tables/test_pairs.csv` | For PointNet with TLS, the mean paired change is +5.01 percentage points (sample SD 11.74). This combination is outside the three examples in Table 12. |
 | Figure 15 | `tables/test_recall_change.csv` | For PointNet and UAV_SERPENTINE, G1 recall rose by 39.13 percentage points and G2 recall fell by 50.00. |
 | Candidate selection | `tables/candidate_retention.csv` | Training used all 2,585 candidates. The filter analysis was retrospective. |
+| Table S10-1 | `development_counts.csv` | Cross-version grading matrix. Of 113 paired grades, 105 were unchanged. |
+| Table S10-2 | `repeat_counts.csv` | Same-rater repeat grading matrix. Of 73 paired grades, 70 were unchanged. |
+
+The two matrices are at the ZIP root. See `tables/paired_grading.csv` for their agreement and linear-weighted kappa summaries.
 
 Compare H+U (human and candidate labels) with H (human labels) within each seed (21, 42 and 87) before averaging. All differences are H+U minus H. The tables reflect one simulated building family. These checks do not rerun the simulations or train new models. Full-corpus scans, trained weights, raw grading histories and the simulation environment are excluded.
 

@@ -1,12 +1,12 @@
 # Six-grade collapse appearance classification from partial point clouds
 
-**Peer review package · v1.0.0-rc.1**  
-[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/BCB-R020-review-v1.0.0-rc.1.zip) · [View the ZIP on GitHub](BCB-R020-review-v1.0.0-rc.1.zip)
+**Peer review package · v1.0.0-rc.2**  
+[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/BCB-R020-review-v1.0.0-rc.2.zip) · [View the ZIP on GitHub](BCB-R020-review-v1.0.0-rc.2.zip)
 
 This package accompanies *From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family*. It links results from partial scans to recorded grades and, for two examples, to the complete geometry and actual model inputs. The archive contains the research files and verification code only.
 
 **Archive SHA-256**  
-`6689edc970e868eb109717af94a8003f26b72b91aa220de37b077c52b1c66249`
+`a62f95ccaf6b67e422d920657a6a1cba4e55daf86872eab02332e0d1738e8d9c`
 
 ## How to verify the results
 
@@ -31,8 +31,15 @@ The script checks the file hashes, reconstructs six input tensors and checks 180
 
 Compare H+U (human and candidate labels) with H (human labels) within each seed (21, 42 and 87) before averaging. All differences are H+U minus H. The tables reflect one simulated building family. These checks do not rerun the simulations or train new models. Full-corpus scans, trained weights, raw grading histories and the simulation environment are excluded.
 
-This pre-release is available for verification. No additional reuse licence is granted.
+## Attribution and reuse for v1.0.0-rc.2
+
+- **Data and examples** — Credit Cheng-Jen Hou and Tsung-Chin Hou. The 29 CSV files and 14 case files are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Software** — `evaluate.py`, `plot_figures.py` and `verify.py` are licensed under the [MIT License](https://opensource.org/license/mit). Copyright (c) 2026 Cheng-Jen Hou.
+
+See the README inside the named ZIP for the full notice and file scope. The [previous review copy](https://github.com/hofelix/bcb-collapse-peer-review/releases/tag/v1.0.0-rc.1) remains available. Only the README and checksum manifest changed inside the ZIP.
 
 ## 繁體中文查核說明
 
 下載頁首指定的 50 檔 ZIP，解壓縮後進入含有 `verify.py` 的目錄，按上述指令執行。程式會查核兩個案例的六組輸入及 180 筆預測，並從既有紀錄重算 18 張 CSV 結果表。圖 13 至 15 的差值均以 H+U 減 H，先依種子配對，再取平均。本版本供審查核對，僅含可公開的研究成果與驗證程式。
+
+本版 43 份資料與案例採 CC BY 4.0，署名為 Cheng-Jen Hou 與 Tsung-Chin Hou。三支 Python 程式採 MIT 授權，權利人為 Cheng-Jen Hou。

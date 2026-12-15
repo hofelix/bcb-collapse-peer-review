@@ -1,10 +1,10 @@
 # Research file index
 
-[Overview](../README.md) · [Classification](results.md) · [Case viewer](cases.md) · [Predictions by classifier](records/)
+[Grading and G2](grading-and-g2.md) · [Overview](../README.md) · [Classification](results.md) · [Case viewer](cases.md) · [Predictions by classifier](records/)
 
-The package contains 50 files. Three groups below separate computed outputs, source records and the files used to reproduce them. Case geometry and arrays are linked individually. Each array also has a readable coordinate view in the case viewer.
+The package contains 54 files. Three groups below separate computed outputs, source records and the files used to reproduce them. Case geometry and arrays are linked individually. Each array also has a readable coordinate view in the case viewer.
 
-## 18 result tables
+## 22 result tables
 
 Result | File | Rows
 ---|---|---:
@@ -16,7 +16,7 @@ Held-out means across seeds | [oof_mean.csv](../package/tables/oof_mean.csv) | 1
 Held-out sample SD | [oof_sd.csv](../package/tables/oof_sd.csv) | 15
 Held-out scores per seed | [oof_seed.csv](../package/tables/oof_seed.csv) | 45
 Changes in development and test scores | [paired_dev_test.csv](../package/tables/paired_dev_test.csv) | 15
-Agreement and weighted kappa | [paired_grading.csv](../package/tables/paired_grading.csv) | 2
+Agreement and both kappa measures | [paired_grading.csv](../package/tables/paired_grading.csv) | 2
 Acquisition profiles by grade | [profile_counts.csv](../package/tables/profile_counts.csv) | 31
 Model results by rubric | [rubric_models.csv](../package/tables/rubric_models.csv) | 20
 Test scores by rubric and seed | [test_by_rubric_seed.csv](../package/tables/test_by_rubric_seed.csv) | 180
@@ -26,6 +26,10 @@ Matched macro-F1 by seed | [test_pairs.csv](../package/tables/test_pairs.csv) | 
 Correct counts and recall changes | [test_recall_change.csv](../package/tables/test_recall_change.csv) | 90
 Test sample SD | [test_sd.csv](../package/tables/test_sd.csv) | 30
 Test scores per seed | [test_seed.csv](../package/tables/test_seed.csv) | 90
+S11-1 · Grade distribution | [s11_1_distribution.csv](../package/tables/s11_1_distribution.csv) | 3
+S11-2 · Direction by building | [s11_2_direction.csv](../package/tables/s11_2_direction.csv) | 8
+S11-3 · Paired changes | [s11_3_paired.csv](../package/tables/s11_3_paired.csv) | 6
+S11-4 · Transitions including totals | [s11_4_transitions.csv](../package/tables/s11_4_transitions.csv) | 6
 
 ## 11 source and supporting tables
 

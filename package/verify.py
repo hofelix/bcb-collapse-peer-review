@@ -1,4 +1,4 @@
-"""Check the package, recompute all 18 tables from scratch and compare exact hashes."""
+"""Check the package, recompute all 22 tables from scratch and compare exact hashes."""
 import csv
 import hashlib
 import os
@@ -78,10 +78,10 @@ def check():
         hashes[name] = expected
     tables = {k:v for k,v in hashes.items() if k.startswith("tables/") and k.endswith(".csv")}
     inputs = [k for k in hashes if "/" not in k and k.endswith(".csv") and k != "case_assets.csv"]
-    if len(tables)!=18 or len(inputs)!=8 or "evaluate.py" not in hashes:
+    if len(tables)!=22 or len(inputs)!=8 or "evaluate.py" not in hashes:
         raise ValueError("Incomplete input set or reference tables.")
     print("Verified", len(hashes), "manifest entries.")
-    assert len(hashes) == 49
+    assert len(hashes) == 53
     verify_cases()
     previous = Path.cwd()
     with tempfile.TemporaryDirectory(prefix="recheck-",dir=root) as tmp:
@@ -99,7 +99,7 @@ def check():
             print("MATCH" if name not in changed else "DIFF", name, actual[name])
         if changed:
             raise ValueError("Check numerical precision, line endings, package versions and data for " + ", ".join(changed))
-    print("PASS: all 18 regenerated tables match byte for byte.")
+    print("PASS: all 22 regenerated tables match byte for byte.")
 
 if __name__=="__main__":
     check()

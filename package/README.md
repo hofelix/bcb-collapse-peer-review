@@ -1,6 +1,6 @@
 # Six-grade collapse classification from partial point clouds
 
-**v1.0.0-rc.3** · [Zenodo](https://doi.org/10.5281/zenodo.25219289) · [GitHub evidence guide](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.3)
+**v1.0.0-rc.4** · [Zenodo](https://doi.org/10.5281/zenodo.25229976) · [GitHub evidence guide](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.4)
 
 This package accompanies “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. It supports recalculation from recorded predictions and counts, review of acquisition baselines and inspection of two examples. It does not contain the manuscript.
 
@@ -14,7 +14,7 @@ This package accompanies “From complete geometry to partial scans: Traceable p
 | Section 5.6.2, Figure 14 and Table S8-2 | [TEST174 seed pairs](tables/test_pairs.csv) | Filter for PointNet and TLS. The mean change across seeds 21, 42 and 87 is +5.01 percentage points, with sample SD 11.74. |
 | Figure 15 | [Recall changes by grade](tables/test_recall_change.csv) | For PointNet with UAV_SERPENTINE, recall rose by 39.13 percentage points for G1 and fell by 50.00 for G2. |
 
-Subtract the human-only score from the augmented score within each seed, then average. Multiply the unrounded proportions by 100 to obtain percentage points. The two arms are labelled human_only (H) and human_plus_pseudo (H+U). The 18 CSV tables in this package are computational outputs. A manuscript table may use several of these files or a subset of their rows.
+Subtract the human-only score from the augmented score within each seed, then average. Multiply the unrounded proportions by 100 to obtain percentage points. The two arms are labelled human_only (H) and human_plus_pseudo (H+U). The 22 CSV tables in this package are computational outputs. A manuscript table may use several of these files or a subset of their rows.
 
 ## Run the checks
 
@@ -25,7 +25,7 @@ python -m pip install -r requirements.txt
 python -I -B verify.py
 ```
 
-The verifier checks the SHA-256 manifest, validates both examples and their six tensors, copies only the eight input CSV files and the evaluation script to an empty temporary directory, and compares all 18 generated CSV files with the reference hashes. It leaves the reference tables intact. A successful run ends with `PASS: all 18 regenerated tables match byte for byte.` Different line endings, numerical libraries or platforms can change a byte-level comparison. Inspect any discrepancy before using the results. To retain freshly generated outputs, run `python -I -B evaluate.py` in a disposable copy. That command writes to `tables/`.
+The verifier checks the SHA-256 manifest, validates both examples and their six tensors, copies only the eight input CSV files and the evaluation script to an empty temporary directory, and compares all 22 generated CSV files with the reference hashes. It leaves the reference tables intact. A successful run ends with `PASS: all 22 regenerated tables match byte for byte.` Different line endings, numerical libraries or platforms can change a byte-level comparison. Inspect any discrepancy before using the results. To retain freshly generated outputs, run `python -I -B evaluate.py` in a disposable copy. That command writes to `tables/`.
 
 To regenerate the plotting checks, install the additional plotting dependency and run the following commands.
 
@@ -55,7 +55,7 @@ In the H+U runs, training used the full candidate pool without vote or distance 
 
 ## Reading the results
 
-Scores are proportions. Multiply by 100 for percentages or percentage-point differences. BA averages per-grade recalls and Macro_F1 averages the six per-grade F1 scores. The SD files use sample standard deviations across seeds. A positive paired difference favours the augmented arm. Version comparisons describe distinct subsets of sources. The historical and same-rater grading matrices support agreement and linearly weighted kappa.
+Scores are proportions. Multiply by 100 for percentages or percentage-point differences. BA averages per-grade recalls and Macro_F1 averages the six per-grade F1 scores. The SD files use sample standard deviations across seeds. A positive paired difference favours the augmented arm. Version comparisons describe distinct subsets of sources. The historical and same-rater grading matrices support agreement, unweighted kappa and linearly weighted kappa.
 
 - Use `tables/rubric_models.csv` for Table S9-3 and `tables/paired_grading.csv` for Tables S10-1 and S10-2.
 - Use `tables/test_recall_change.csv` for Figure 15. A grade's denominator is its number of sources multiplied by three seeds.
@@ -70,6 +70,19 @@ The simulation used a 10 s duration setting and generation seed 21. Amplitude is
 **Figure 11a–b.** `figures/figure11_response.csv` contains 40 amplitudes (0.025–1 m, step 0.025) by 100 frequencies (0.05–5 Hz, step 0.05). The three invalid settings have blank response values. The zero-amplitude control is outside this grid. The two response columns are the within-case 95th percentiles of member rotations relative to their initial orientations (degrees) and horizontal displacements (metres). The script uses the recorded P95 values. It omits cells touching invalid settings and applies log10(1 + displacement in metres) to the height of panel b, labelling ticks in metres. It does not fill holes with synthetic data.
 
 Across the 3,997 valid dynamic settings, 3,667 have a rotation P95 of at least 90 degrees. Median rotation P95 is 137.00 degrees. The displacement P95 quartiles are 2.35, 4.37 and 9.42 m.
+
+## Checking S10 and S11
+
+Run the verifier above. The two count matrices give separate estimates of unweighted and linearly weighted Cohen’s kappa in tables/paired_grading.csv. Neither series estimates agreement between independent raters.
+
+For S11, filter the held-out and test predictions separately to truth 2 and join sources.csv on case_id. OOF_H is the held-out evaluation. TEST_H and TEST_HU refer to human-only and augmented training on the same test buildings. A source supplies 45 predictions per arm.
+
+- [S11-1](tables/s11_1_distribution.csv) counts predictions by grade. Divide below by errors for the share of errors below G2.
+- [S11-2](tables/s11_2_direction.csv) counts buildings with more errors below than above G2 and buildings with a strict G1 majority among errors. The v5.5 rows use the recorded rubric. The minus3 rows remove the same three buildings with the most H predictions of G0 from both arms.
+- [S11-3](tables/s11_3_paired.csv) shows recall as a proportion and the H+U minus H difference in percentage points. Matching uses case_id, model, modality and seed. Omitting one model leaves 36 pairs per building.
+- [S11-4](tables/s11_4_transitions.csv) cross-tabulates paired predictions from H (rows) to H+U (columns). Neither arm predicted G5.
+
+These post hoc comparisons use recorded predictions. They cannot establish which structural members were visible or isolate a causal mechanism.
 
 ## Two contrasting G2 examples
 
@@ -88,15 +101,15 @@ Full-corpus scans, point-cloud training weights, raw rater histories, project de
 
 ## Version and reuse
 
-This version corrects the guide to Table 12 and Figure 14 and updates the data citation. Only README.md and SHA256SUMS.txt differ from the previous archived package. All 48 research, code and dependency files are byte-identical. SHA256SUMS.txt covers the other 49 files in the archive.
+The previous package supplied 18 result tables. This version extends paired grading and adds four tables using the same recorded decisions. SHA256SUMS.txt covers the other 53 files in the archive.
 
 ### Dataset citation
 
-Hou, Cheng-Jen, and Hou, Tsung-Chin. Reproducibility package for “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. Version v1.0.0-rc.3. [Zenodo](https://doi.org/10.5281/zenodo.25219289) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review).
+Hou, Cheng-Jen, and Hou, Tsung-Chin. Reproducibility package for “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. Version v1.0.0-rc.4. [Zenodo](https://doi.org/10.5281/zenodo.25229976) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review).
 
 ### Data and examples
 
-All 29 CSV files and the 14 files under `cases/` are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit **Cheng-Jen Hou and Tsung-Chin Hou** for reuse of these 43 files. Include the source, link to the licence and describe any changes.
+All 33 CSV files and the 14 files under `cases/` are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit **Cheng-Jen Hou and Tsung-Chin Hou** for reuse of these 47 files. Include the source, link to the licence and describe any changes.
 
 ### Software
 
@@ -130,6 +143,6 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 <details>
 <summary>繁體中文｜查證步驟</summary>
 
-解壓縮後進入含有 verify.py 的目錄。請在獨立 Python 環境安裝 requirements.txt 所列套件，再執行上方指令。程式核對兩案六組模型輸入，並從既有預測與統計紀錄重算 18 張結果表。無須 GPU。圖 13 至 15 的差值均為 H+U 減 H，單位為百分點。三支程式採 MIT 授權。29 個 CSV 及 cases/ 內 14 個案例檔案採 CC BY 4.0，資料再利用署名與資料集引用均依序列為 Cheng-Jen Hou 與 Tsung-Chin Hou。
+解壓縮後進入含有 verify.py 的目錄。請在獨立 Python 環境安裝 requirements.txt 所列套件，再執行上方指令。程式核對兩案六組模型輸入，並從既有預測與統計紀錄重算 22 張結果表。無須 GPU。圖 13 至 15 的差值均為 H+U 減 H，單位為百分點。三支程式採 MIT 授權。33 個 CSV 及 cases/ 內 14 個案例檔案採 CC BY 4.0，資料再利用署名與資料集引用均依序列為 Cheng-Jen Hou 與 Tsung-Chin Hou。
 
 </details>

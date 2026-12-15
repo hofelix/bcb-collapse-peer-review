@@ -20,6 +20,8 @@ The parameter grid contains 4,000 combinations. Three invalid settings have miss
 
 ## Grading checks
 
+[View both kappa measures and the four G2 analyses](grading-and-g2.md)
+
 Comparison | Unchanged | Linearly weighted κ | Count matrix
 ---|---:|---:|---
 Across rubric versions, G3–G5 | 105 / 113 | 0.918 | [3 × 3](../package/development_counts.csv)

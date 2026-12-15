@@ -1,6 +1,6 @@
 # Six-grade collapse classification from partial point clouds
 
-**GitHub preview candidate v1.0.0-rc.3 · Archived dataset v1.0.0-rc.2**
+**v1.0.0-rc.3** · [Zenodo](https://doi.org/10.5281/zenodo.25219289) · [GitHub evidence guide](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.3)
 
 This package accompanies “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. It supports recalculation from recorded predictions and counts, review of acquisition baselines and inspection of two examples. It does not contain the manuscript.
 
@@ -88,11 +88,11 @@ Full-corpus scans, point-cloud training weights, raw rater histories, project de
 
 ## Version and reuse
 
-This preview corrects the navigation for Table 12 and Figure 14. Only README.md and SHA256SUMS.txt differ from the archived v1.0.0-rc.2 package. All 48 remaining files are byte-identical. SHA256SUMS.txt covers the other 49 files in the archive.
+This version corrects the guide to Table 12 and Figure 14 and updates the data citation. Only README.md and SHA256SUMS.txt differ from the previous archived package. All 48 research, code and dependency files are byte-identical. SHA256SUMS.txt covers the other 49 files in the archive.
 
 ### Dataset citation
 
-Hou, Cheng-Jen, and Hou, Tsung-Chin. Reproducibility package for “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. Version v1.0.0-rc.2. [Zenodo](https://doi.org/10.5281/zenodo.25205140) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review).
+Hou, Cheng-Jen, and Hou, Tsung-Chin. Reproducibility package for “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. Version v1.0.0-rc.3. [Zenodo](https://doi.org/10.5281/zenodo.25219289) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review).
 
 ### Data and examples
 

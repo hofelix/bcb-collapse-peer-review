@@ -1,7 +1,7 @@
 # From complete geometry to partial scans
 
 **Six-grade collapse appearance classification in one simulated building family**  
-Cheng-Jen Hou and Tsung-Chin Hou · [Archived dataset](https://doi.org/10.5281/zenodo.25205140) · [Citation](CITATION.cff)
+Cheng-Jen Hou and Tsung-Chin Hou · **v1.0.0-rc.3** · [Zenodo dataset](https://doi.org/10.5281/zenodo.25219289) · [Citation](CITATION.cff)
 
 [Compare two buildings](preview/cases.md) · [Explore all 15 settings](preview/results.md) · [Browse predictions](preview/records/) · [Open the 50-file index](preview/index.md)
 
@@ -46,8 +46,10 @@ python -I -B verify.py
 
 Verification checks the recorded predictions, reconstructs six inputs and regenerates 18 result tables. The package excludes full-corpus scans, model weights, raw grading histories and the simulation environment.
 
-## Version history and reuse
+## Version and reuse
 
-The **v1.0.0-rc.3 preview candidate** corrects the guide to Table 12 and Figure 14. Its 50-file ZIP and [package directory](package/) contain identical files. Only the README and checksum list differ from [v1.0.0-rc.2](https://github.com/hofelix/bcb-collapse-peer-review/releases/tag/v1.0.0-rc.2). The 48 research, code and dependency files remain byte-identical. Additional views in this repository are derived from those records.
+The GitHub and [Zenodo](https://doi.org/10.5281/zenodo.25219289) copies of **v1.0.0-rc.3** contain the same 50-file verification ZIP. The [package directory](package/) contains the same files in browsable form. The figures and navigation pages in this repository are derived from the research records and are separate from that ZIP.
 
-The [Zenodo DOI](https://doi.org/10.5281/zenodo.25205140) identifies the archived **v1.0.0-rc.2** dataset. Historical ZIPs at the repository root preserve earlier links. [Licenses and attribution](LICENSE.md)
+This version corrects the guide to Table 12 and Figure 14 and updates the citation and checksums. The 48 data, case, software and dependency files are unchanged from the previous archived version. Earlier ZIPs at the repository root preserve historical links.
+
+[Licenses and attribution](LICENSE.md)

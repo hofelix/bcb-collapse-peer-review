@@ -1,0 +1,91 @@
+model,modality,seed,arm,case_id,truth,prediction
+MinimalRoiPointNet,TLS,21,human_only,job_000811,2,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,TLS,42,human_only,job_000811,2,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,TLS,87,human_only,job_000811,2,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,job_000811,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,job_000811,2,0
+PointNet,TLS,21,human_only,job_000811,2,0
+PointNet,TLS,21,human_plus_pseudo,job_000811,2,0
+PointNet,TLS,42,human_only,job_000811,2,1
+PointNet,TLS,42,human_plus_pseudo,job_000811,2,0
+PointNet,TLS,87,human_only,job_000811,2,0
+PointNet,TLS,87,human_plus_pseudo,job_000811,2,1
+PointNet,UAV_SERPENTINE,21,human_only,job_000811,2,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,job_000811,2,1
+PointNet,UAV_SERPENTINE,42,human_only,job_000811,2,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,job_000811,2,1
+PointNet,UAV_SERPENTINE,87,human_only,job_000811,2,1
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,job_000811,2,1
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,job_000811,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,job_000811,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,job_000811,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,job_000811,2,1
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,job_000811,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,job_000811,2,1
+PointNet++,TLS,21,human_only,job_000811,2,0
+PointNet++,TLS,21,human_plus_pseudo,job_000811,2,0
+PointNet++,TLS,42,human_only,job_000811,2,0
+PointNet++,TLS,42,human_plus_pseudo,job_000811,2,0
+PointNet++,TLS,87,human_only,job_000811,2,0
+PointNet++,TLS,87,human_plus_pseudo,job_000811,2,0
+PointNet++,UAV_SERPENTINE,21,human_only,job_000811,2,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,job_000811,2,0
+PointNet++,UAV_SERPENTINE,42,human_only,job_000811,2,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,job_000811,2,0
+PointNet++,UAV_SERPENTINE,87,human_only,job_000811,2,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,job_000811,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,job_000811,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,job_000811,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,job_000811,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,job_000811,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,job_000811,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,job_000811,2,0
+Point Transformer,TLS,21,human_only,job_000811,2,0
+Point Transformer,TLS,21,human_plus_pseudo,job_000811,2,0
+Point Transformer,TLS,42,human_only,job_000811,2,0
+Point Transformer,TLS,42,human_plus_pseudo,job_000811,2,0
+Point Transformer,TLS,87,human_only,job_000811,2,0
+Point Transformer,TLS,87,human_plus_pseudo,job_000811,2,0
+Point Transformer,UAV_SERPENTINE,21,human_only,job_000811,2,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,job_000811,2,0
+Point Transformer,UAV_SERPENTINE,42,human_only,job_000811,2,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,job_000811,2,0
+Point Transformer,UAV_SERPENTINE,87,human_only,job_000811,2,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,job_000811,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,job_000811,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,job_000811,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,job_000811,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,job_000811,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,job_000811,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,job_000811,2,0
+DGCNN,TLS,21,human_only,job_000811,2,0
+DGCNN,TLS,21,human_plus_pseudo,job_000811,2,0
+DGCNN,TLS,42,human_only,job_000811,2,0
+DGCNN,TLS,42,human_plus_pseudo,job_000811,2,0
+DGCNN,TLS,87,human_only,job_000811,2,0
+DGCNN,TLS,87,human_plus_pseudo,job_000811,2,0
+DGCNN,UAV_SERPENTINE,21,human_only,job_000811,2,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,job_000811,2,0
+DGCNN,UAV_SERPENTINE,42,human_only,job_000811,2,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,job_000811,2,0
+DGCNN,UAV_SERPENTINE,87,human_only,job_000811,2,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,job_000811,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,job_000811,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,job_000811,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,job_000811,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,job_000811,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,job_000811,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,job_000811,2,0

@@ -1,50 +1,53 @@
-# Six-grade collapse appearance classification from partial point clouds
+# From complete geometry to partial scans
 
-**Peer review package · v1.0.0-rc.2**  
-[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/BCB-R020-review-v1.0.0-rc.2.zip) · [View the ZIP on GitHub](BCB-R020-review-v1.0.0-rc.2.zip) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25205140)
+**Six-grade collapse appearance classification in one simulated building family**  
+Cheng-Jen Hou and Tsung-Chin Hou · [Archived dataset](https://doi.org/10.5281/zenodo.25205140) · [Citation](CITATION.cff)
 
-This package accompanies *From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family*. It links results from partial scans to recorded grades and, for two examples, to the complete geometry and actual model inputs. The archive contains the research files and verification code only.
+[Compare two buildings](preview/cases.md) · [Explore all 15 settings](preview/results.md) · [Browse predictions](preview/records/) · [Open the 50-file index](preview/index.md)
 
-**Archive SHA-256**  
-`a62f95ccaf6b67e422d920657a6a1cba4e55daf86872eab02332e0d1738e8d9c`
+Can a classifier recover a building’s appearance grade when the scan omits part of its geometry? Both buildings below were graded G2 from the full model. Across 90 predictions each, the first received no G2 predictions and the second received 69. Open the case comparison to trace these counts to individual model decisions and sampled points.
 
-## How to verify the results
+[![Complete geometry and the three sampled surveys of two G2 buildings](preview/geometry-and-scans.png)](preview/cases.md)
 
-Download the named ZIP above, extract it into a writable folder and open that folder. The archive opens directly at `verify.py`. The reference environment used Python 3.13.9 on Windows. In a fresh Python environment run
+**How to read the comparison.** The first column shows the complete above-ground wireframe. The other columns show all 2,048 sampled points per survey. Counts combine two training arms, five classifiers and three seeds per survey. The examples cannot establish whether a specific joint was observed.
 
-```sh
+## Check a reported result
+
+Manuscript | Finding | Inspect in GitHub
+---|---|---
+Figures 9 and 11a–b | 3,998 valid buildings and three surveys per building | [Input grid and response plots](preview/study.md)
+Tables 9 and 9a | G2 had the lowest mean recall in all 15 settings. Point Transformer with TLS reached 82.16% balanced accuracy. | [Cross-validation](preview/results.md#cross-validation) · [Baseline](package/tables/baseline.csv)
+Figure 12b–c | The same reference grade produced contrasting predictions. | [Case 811](preview/cases.md#figure-12b) · [Case 390](preview/cases.md#figure-12c)
+Table 11 and Figure 13 | Development scores use 173 cases. | [Changes by setting](package/tables/paired_dev_test.csv) · [Confusion counts](package/dev_cells.csv)
+Table 12 | PointNet with serpentine UAV scans changed by **−13.93 ± 13.47** percentage points. | [Paired test changes](preview/results.md#paired-changes)
+Section 5.6.2, Figure 14 and Table S8-2 | PointNet with TLS changed by **+5.01 ± 11.74** percentage points. | [Three seed pairs per setting](package/tables/test_pairs.csv)
+Figure 15 | For PointNet with serpentine scans, G1 recall rose 39.13 points and G2 recall fell 50.00 points. | [Recall by grade](preview/results.md#recall-by-grade)
+Tables S10-1 and S10-2 | Cross-version and same-rater checks measure different forms of agreement. | [Two grading matrices](preview/study.md#grading-checks)
+
+H uses human labels. H+U adds [2,585 candidates](package/candidate_pool.csv), none graded G2–G4. Changes use H+U minus H within each seed. Mean ± sample SD uses training seeds 21, 42 and 87. These findings concern a single simulated family. Generalization to field scans remains untested.
+
+## Inspect the evidence
+
+- [18 computed result tables](preview/index.md#18-result-tables) and [supporting records](package/)
+- [24,840 held-out and 15,660 retrospective test predictions](preview/records/), split into smaller tables by classifier
+- [Two worked examples](preview/cases.md), including six coordinate tables with source row indices and normalized inputs
+- [Evaluation](package/evaluate.py), [verification](package/verify.py), [plotting](package/plot_figures.py) and [data dictionary](package/README.md)
+
+## Optional local verification
+
+[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/downloads/BCB-review-v1.0.0-rc.3.zip) · [Archive checksum](downloads/SHA256SUMS.txt) · [File checksums](package/SHA256SUMS.txt)
+
+In a clean Python environment, start in the extracted folder or in [package](package/) from a checkout. Use Python 3.13.9 on Windows for the closest match to the reference run.
+
+~~~sh
 python -m pip install -r requirements.txt
 python -I -B verify.py
-```
+~~~
 
-The script checks the file hashes, reconstructs six input tensors and checks 180 predictions for two G2 examples. It then recomputes 18 CSV result tables from recorded predictions and counts in a temporary directory. A successful run ends with `PASS: all 18 regenerated tables match byte for byte.` The calculation requires no GPU. See the README inside the ZIP for the data dictionary, environment and optional plotting commands.
+Verification checks the recorded predictions, reconstructs six inputs and regenerates 18 result tables. The package excludes full-corpus scans, model weights, raw grading histories and the simulation environment.
 
-## Where to look in the extracted ZIP
+## Version history and reuse
 
-| Manuscript | File | Check |
-|---|---|---|
-| Figure 12b–c | `tables/case_predictions.csv`, `case_assets.csv`, `cases/` | Compare the two G2 examples, job_000390 and job_000811, across all three surveys. |
-| Table 11 and Figure 13 | `tables/paired_dev_test.csv`, `dev_cells.csv` | Use the development-set column for DEV173. |
-| Table 12 | `tables/test_pairs.csv` | For PointNet with `UAV_SERPENTINE`, the mean paired change in Macro-F1 is −13.93 percentage points (sample SD 13.47). |
-| Section 5.6.2, Figure 14 and Table S8-2 | `tables/test_pairs.csv` | For PointNet with TLS, the mean paired change is +5.01 percentage points (sample SD 11.74). This combination is outside the three examples in Table 12. |
-| Figure 15 | `tables/test_recall_change.csv` | For PointNet and UAV_SERPENTINE, G1 recall rose by 39.13 percentage points and G2 recall fell by 50.00. |
-| Candidate selection | `tables/candidate_retention.csv` | Training used all 2,585 candidates. The filter analysis was retrospective. |
-| Table S10-1 | `development_counts.csv` | Cross-version grading matrix. Of 113 paired grades, 105 were unchanged. |
-| Table S10-2 | `repeat_counts.csv` | Same-rater repeat grading matrix. Of 73 paired grades, 70 were unchanged. |
+The **v1.0.0-rc.3 preview candidate** corrects the guide to Table 12 and Figure 14. Its 50-file ZIP and [package directory](package/) contain identical files. Only the README and checksum list differ from [v1.0.0-rc.2](https://github.com/hofelix/bcb-collapse-peer-review/releases/tag/v1.0.0-rc.2). The 48 research, code and dependency files remain byte-identical. Additional views in this repository are derived from those records.
 
-The two matrices are at the ZIP root. See `tables/paired_grading.csv` for their agreement and linear-weighted kappa summaries.
-
-Compare H+U (human and candidate labels) with H (human labels) within each seed (21, 42 and 87) before averaging. All differences are H+U minus H. The tables reflect one simulated building family. These checks do not rerun the simulations or train new models. Full-corpus scans, trained weights, raw grading histories and the simulation environment are excluded.
-
-## Attribution and reuse for v1.0.0-rc.2
-
-- **Data and examples** — Credit Cheng-Jen Hou and Tsung-Chin Hou. The 29 CSV files and 14 case files are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Software** — `evaluate.py`, `plot_figures.py` and `verify.py` are licensed under the [MIT License](https://opensource.org/license/mit). Copyright (c) 2026 Cheng-Jen Hou.
-
-See the README inside the named ZIP for the full notice and file scope. The [previous review copy](https://github.com/hofelix/bcb-collapse-peer-review/releases/tag/v1.0.0-rc.1) remains available. Only the README and checksum manifest changed inside the ZIP.
-
-## 繁體中文查核說明
-
-下載頁首指定的 50 檔 ZIP，解壓縮後進入含有 `verify.py` 的目錄，按上述指令執行。程式會查核兩個案例的六組輸入及 180 筆預測，並從既有紀錄重算 18 張 CSV 結果表。圖 13 至 15 的差值均以 H+U 減 H，先依種子配對，再取平均。本版本供審查核對，僅含可公開的研究成果與驗證程式。
-
-本版 43 份資料與案例採 CC BY 4.0，署名為 Cheng-Jen Hou 與 Tsung-Chin Hou。三支 Python 程式採 MIT 授權，權利人為 Cheng-Jen Hou。
+The [Zenodo DOI](https://doi.org/10.5281/zenodo.25205140) identifies the archived **v1.0.0-rc.2** dataset. Historical ZIPs at the repository root preserve earlier links. [Licenses and attribution](LICENSE.md)

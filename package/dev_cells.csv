@@ -1,0 +1,3241 @@
+model,modality,seed,arm,truth,prediction,count
+MinimalRoiPointNet,TLS,21,human_only,0,0,14
+MinimalRoiPointNet,TLS,21,human_only,0,1,1
+MinimalRoiPointNet,TLS,21,human_only,0,2,0
+MinimalRoiPointNet,TLS,21,human_only,0,3,0
+MinimalRoiPointNet,TLS,21,human_only,0,4,0
+MinimalRoiPointNet,TLS,21,human_only,0,5,0
+MinimalRoiPointNet,TLS,21,human_only,1,0,0
+MinimalRoiPointNet,TLS,21,human_only,1,1,16
+MinimalRoiPointNet,TLS,21,human_only,1,2,6
+MinimalRoiPointNet,TLS,21,human_only,1,3,1
+MinimalRoiPointNet,TLS,21,human_only,1,4,0
+MinimalRoiPointNet,TLS,21,human_only,1,5,0
+MinimalRoiPointNet,TLS,21,human_only,2,0,0
+MinimalRoiPointNet,TLS,21,human_only,2,1,7
+MinimalRoiPointNet,TLS,21,human_only,2,2,6
+MinimalRoiPointNet,TLS,21,human_only,2,3,4
+MinimalRoiPointNet,TLS,21,human_only,2,4,2
+MinimalRoiPointNet,TLS,21,human_only,2,5,0
+MinimalRoiPointNet,TLS,21,human_only,3,0,0
+MinimalRoiPointNet,TLS,21,human_only,3,1,0
+MinimalRoiPointNet,TLS,21,human_only,3,2,0
+MinimalRoiPointNet,TLS,21,human_only,3,3,4
+MinimalRoiPointNet,TLS,21,human_only,3,4,7
+MinimalRoiPointNet,TLS,21,human_only,3,5,0
+MinimalRoiPointNet,TLS,21,human_only,4,0,0
+MinimalRoiPointNet,TLS,21,human_only,4,1,0
+MinimalRoiPointNet,TLS,21,human_only,4,2,0
+MinimalRoiPointNet,TLS,21,human_only,4,3,0
+MinimalRoiPointNet,TLS,21,human_only,4,4,14
+MinimalRoiPointNet,TLS,21,human_only,4,5,7
+MinimalRoiPointNet,TLS,21,human_only,5,0,0
+MinimalRoiPointNet,TLS,21,human_only,5,1,0
+MinimalRoiPointNet,TLS,21,human_only,5,2,0
+MinimalRoiPointNet,TLS,21,human_only,5,3,0
+MinimalRoiPointNet,TLS,21,human_only,5,4,4
+MinimalRoiPointNet,TLS,21,human_only,5,5,80
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,0,0,14
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,0,1,1
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,1,1,16
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,1,2,5
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,1,3,2
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,2,0,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,2,1,7
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,2,2,6
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,2,3,4
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,2,4,2
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,3,2,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,3,3,4
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,3,4,7
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,4,2,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,4,3,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,4,4,14
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,4,5,7
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,5,4,4
+MinimalRoiPointNet,TLS,21,human_plus_pseudo,5,5,80
+MinimalRoiPointNet,TLS,42,human_only,0,0,15
+MinimalRoiPointNet,TLS,42,human_only,0,1,0
+MinimalRoiPointNet,TLS,42,human_only,0,2,0
+MinimalRoiPointNet,TLS,42,human_only,0,3,0
+MinimalRoiPointNet,TLS,42,human_only,0,4,0
+MinimalRoiPointNet,TLS,42,human_only,0,5,0
+MinimalRoiPointNet,TLS,42,human_only,1,0,0
+MinimalRoiPointNet,TLS,42,human_only,1,1,15
+MinimalRoiPointNet,TLS,42,human_only,1,2,6
+MinimalRoiPointNet,TLS,42,human_only,1,3,2
+MinimalRoiPointNet,TLS,42,human_only,1,4,0
+MinimalRoiPointNet,TLS,42,human_only,1,5,0
+MinimalRoiPointNet,TLS,42,human_only,2,0,2
+MinimalRoiPointNet,TLS,42,human_only,2,1,5
+MinimalRoiPointNet,TLS,42,human_only,2,2,6
+MinimalRoiPointNet,TLS,42,human_only,2,3,4
+MinimalRoiPointNet,TLS,42,human_only,2,4,2
+MinimalRoiPointNet,TLS,42,human_only,2,5,0
+MinimalRoiPointNet,TLS,42,human_only,3,0,0
+MinimalRoiPointNet,TLS,42,human_only,3,1,0
+MinimalRoiPointNet,TLS,42,human_only,3,2,0
+MinimalRoiPointNet,TLS,42,human_only,3,3,6
+MinimalRoiPointNet,TLS,42,human_only,3,4,5
+MinimalRoiPointNet,TLS,42,human_only,3,5,0
+MinimalRoiPointNet,TLS,42,human_only,4,0,0
+MinimalRoiPointNet,TLS,42,human_only,4,1,0
+MinimalRoiPointNet,TLS,42,human_only,4,2,1
+MinimalRoiPointNet,TLS,42,human_only,4,3,2
+MinimalRoiPointNet,TLS,42,human_only,4,4,11
+MinimalRoiPointNet,TLS,42,human_only,4,5,7
+MinimalRoiPointNet,TLS,42,human_only,5,0,0
+MinimalRoiPointNet,TLS,42,human_only,5,1,0
+MinimalRoiPointNet,TLS,42,human_only,5,2,0
+MinimalRoiPointNet,TLS,42,human_only,5,3,0
+MinimalRoiPointNet,TLS,42,human_only,5,4,4
+MinimalRoiPointNet,TLS,42,human_only,5,5,80
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,1,1,15
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,1,2,5
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,1,3,3
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,2,1,6
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,2,2,4
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,2,3,6
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,2,4,2
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,3,2,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,3,3,5
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,3,4,6
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,4,2,1
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,4,3,2
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,4,4,11
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,4,5,7
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,5,4,4
+MinimalRoiPointNet,TLS,42,human_plus_pseudo,5,5,80
+MinimalRoiPointNet,TLS,87,human_only,0,0,15
+MinimalRoiPointNet,TLS,87,human_only,0,1,0
+MinimalRoiPointNet,TLS,87,human_only,0,2,0
+MinimalRoiPointNet,TLS,87,human_only,0,3,0
+MinimalRoiPointNet,TLS,87,human_only,0,4,0
+MinimalRoiPointNet,TLS,87,human_only,0,5,0
+MinimalRoiPointNet,TLS,87,human_only,1,0,1
+MinimalRoiPointNet,TLS,87,human_only,1,1,14
+MinimalRoiPointNet,TLS,87,human_only,1,2,7
+MinimalRoiPointNet,TLS,87,human_only,1,3,1
+MinimalRoiPointNet,TLS,87,human_only,1,4,0
+MinimalRoiPointNet,TLS,87,human_only,1,5,0
+MinimalRoiPointNet,TLS,87,human_only,2,0,2
+MinimalRoiPointNet,TLS,87,human_only,2,1,6
+MinimalRoiPointNet,TLS,87,human_only,2,2,7
+MinimalRoiPointNet,TLS,87,human_only,2,3,1
+MinimalRoiPointNet,TLS,87,human_only,2,4,3
+MinimalRoiPointNet,TLS,87,human_only,2,5,0
+MinimalRoiPointNet,TLS,87,human_only,3,0,0
+MinimalRoiPointNet,TLS,87,human_only,3,1,0
+MinimalRoiPointNet,TLS,87,human_only,3,2,2
+MinimalRoiPointNet,TLS,87,human_only,3,3,4
+MinimalRoiPointNet,TLS,87,human_only,3,4,5
+MinimalRoiPointNet,TLS,87,human_only,3,5,0
+MinimalRoiPointNet,TLS,87,human_only,4,0,0
+MinimalRoiPointNet,TLS,87,human_only,4,1,0
+MinimalRoiPointNet,TLS,87,human_only,4,2,1
+MinimalRoiPointNet,TLS,87,human_only,4,3,2
+MinimalRoiPointNet,TLS,87,human_only,4,4,11
+MinimalRoiPointNet,TLS,87,human_only,4,5,7
+MinimalRoiPointNet,TLS,87,human_only,5,0,0
+MinimalRoiPointNet,TLS,87,human_only,5,1,0
+MinimalRoiPointNet,TLS,87,human_only,5,2,0
+MinimalRoiPointNet,TLS,87,human_only,5,3,0
+MinimalRoiPointNet,TLS,87,human_only,5,4,4
+MinimalRoiPointNet,TLS,87,human_only,5,5,80
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,1,1,15
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,1,2,7
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,1,3,1
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,2,1,7
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,2,2,6
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,2,3,2
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,2,4,3
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,3,2,1
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,3,3,5
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,3,4,5
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,4,2,1
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,4,3,1
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,4,4,12
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,4,5,7
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,5,4,4
+MinimalRoiPointNet,TLS,87,human_plus_pseudo,5,5,80
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,1,1,16
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,1,2,7
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,2,1,7
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,2,2,9
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,2,3,2
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,3,2,2
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,3,3,5
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,3,4,4
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,4,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,4,4,16
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,4,5,5
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,5,4,1
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_only,5,5,83
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,1,18
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,2,5
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,1,7
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,2,11
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,2,2
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,3,6
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,4,3
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,4,16
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,5,5
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,4,1
+MinimalRoiPointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,5,83
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,1,1,17
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,1,2,6
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,2,1,6
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,2,2,9
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,2,3,3
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,3,3,7
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,3,4,4
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,4,3,1
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,4,4,18
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,4,5,2
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,5,4,1
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_only,5,5,83
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,1,18
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,2,5
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,1,6
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,2,9
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,3,3
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,3,7
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,4,4
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,3,1
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,4,18
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,5,2
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,5,84
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,1,1,14
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,1,2,8
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,1,3,1
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,2,1,3
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,2,2,11
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,2,3,4
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,3,3,2
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,3,4,9
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,4,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,4,4,10
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,4,5,11
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,5,4,1
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_only,5,5,83
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,1,14
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,2,8
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,3,1
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,1,3
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,2,11
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,3,4
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,3,1
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,4,10
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,4,10
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,5,11
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,4,1
+MinimalRoiPointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,5,83
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,1,16
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,2,7
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,1,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,2,10
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,3,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,4,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,2,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,3,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,4,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,3,2
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,4,15
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,5,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,4,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,5,80
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,1,16
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,2,7
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,1,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,2,10
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,3,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,4,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,2,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,3,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,4,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,3,2
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,4,13
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,5,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,4,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,5,80
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,1,13
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,2,10
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,1,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,2,14
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,3,9
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,4,2
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,3,5
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,4,11
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,5,5
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,4,5
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,5,79
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,1,14
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,2,9
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,1,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,2,14
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,3,9
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,4,2
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,3,4
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,4,11
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,5,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,4,5
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,5,79
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,1,17
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,2,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,1,7
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,2,9
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,3,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,5,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,3,10
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,4,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,3,3
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,4,10
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,5,8
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,4,3
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,5,81
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,0,15
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,1,17
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,2,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,0,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,1,6
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,2,10
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,3,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,4,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,5,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,3,10
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,4,1
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,5,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,3,3
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,4,9
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,5,9
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,0,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,1,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,2,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,3,0
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,4,2
+MinimalRoiPointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,5,82
+PointNet,TLS,21,human_only,0,0,12
+PointNet,TLS,21,human_only,0,1,3
+PointNet,TLS,21,human_only,0,2,0
+PointNet,TLS,21,human_only,0,3,0
+PointNet,TLS,21,human_only,0,4,0
+PointNet,TLS,21,human_only,0,5,0
+PointNet,TLS,21,human_only,1,0,1
+PointNet,TLS,21,human_only,1,1,10
+PointNet,TLS,21,human_only,1,2,12
+PointNet,TLS,21,human_only,1,3,0
+PointNet,TLS,21,human_only,1,4,0
+PointNet,TLS,21,human_only,1,5,0
+PointNet,TLS,21,human_only,2,0,2
+PointNet,TLS,21,human_only,2,1,4
+PointNet,TLS,21,human_only,2,2,13
+PointNet,TLS,21,human_only,2,3,0
+PointNet,TLS,21,human_only,2,4,0
+PointNet,TLS,21,human_only,2,5,0
+PointNet,TLS,21,human_only,3,0,0
+PointNet,TLS,21,human_only,3,1,0
+PointNet,TLS,21,human_only,3,2,0
+PointNet,TLS,21,human_only,3,3,5
+PointNet,TLS,21,human_only,3,4,5
+PointNet,TLS,21,human_only,3,5,1
+PointNet,TLS,21,human_only,4,0,0
+PointNet,TLS,21,human_only,4,1,0
+PointNet,TLS,21,human_only,4,2,0
+PointNet,TLS,21,human_only,4,3,0
+PointNet,TLS,21,human_only,4,4,16
+PointNet,TLS,21,human_only,4,5,5
+PointNet,TLS,21,human_only,5,0,0
+PointNet,TLS,21,human_only,5,1,0
+PointNet,TLS,21,human_only,5,2,0
+PointNet,TLS,21,human_only,5,3,0
+PointNet,TLS,21,human_only,5,4,0
+PointNet,TLS,21,human_only,5,5,84
+PointNet,TLS,21,human_plus_pseudo,0,0,11
+PointNet,TLS,21,human_plus_pseudo,0,1,4
+PointNet,TLS,21,human_plus_pseudo,0,2,0
+PointNet,TLS,21,human_plus_pseudo,0,3,0
+PointNet,TLS,21,human_plus_pseudo,0,4,0
+PointNet,TLS,21,human_plus_pseudo,0,5,0
+PointNet,TLS,21,human_plus_pseudo,1,0,1
+PointNet,TLS,21,human_plus_pseudo,1,1,22
+PointNet,TLS,21,human_plus_pseudo,1,2,0
+PointNet,TLS,21,human_plus_pseudo,1,3,0
+PointNet,TLS,21,human_plus_pseudo,1,4,0
+PointNet,TLS,21,human_plus_pseudo,1,5,0
+PointNet,TLS,21,human_plus_pseudo,2,0,2
+PointNet,TLS,21,human_plus_pseudo,2,1,16
+PointNet,TLS,21,human_plus_pseudo,2,2,1
+PointNet,TLS,21,human_plus_pseudo,2,3,0
+PointNet,TLS,21,human_plus_pseudo,2,4,0
+PointNet,TLS,21,human_plus_pseudo,2,5,0
+PointNet,TLS,21,human_plus_pseudo,3,0,0
+PointNet,TLS,21,human_plus_pseudo,3,1,0
+PointNet,TLS,21,human_plus_pseudo,3,2,1
+PointNet,TLS,21,human_plus_pseudo,3,3,10
+PointNet,TLS,21,human_plus_pseudo,3,4,0
+PointNet,TLS,21,human_plus_pseudo,3,5,0
+PointNet,TLS,21,human_plus_pseudo,4,0,0
+PointNet,TLS,21,human_plus_pseudo,4,1,0
+PointNet,TLS,21,human_plus_pseudo,4,2,0
+PointNet,TLS,21,human_plus_pseudo,4,3,1
+PointNet,TLS,21,human_plus_pseudo,4,4,20
+PointNet,TLS,21,human_plus_pseudo,4,5,0
+PointNet,TLS,21,human_plus_pseudo,5,0,0
+PointNet,TLS,21,human_plus_pseudo,5,1,0
+PointNet,TLS,21,human_plus_pseudo,5,2,0
+PointNet,TLS,21,human_plus_pseudo,5,3,0
+PointNet,TLS,21,human_plus_pseudo,5,4,1
+PointNet,TLS,21,human_plus_pseudo,5,5,83
+PointNet,TLS,42,human_only,0,0,0
+PointNet,TLS,42,human_only,0,1,15
+PointNet,TLS,42,human_only,0,2,0
+PointNet,TLS,42,human_only,0,3,0
+PointNet,TLS,42,human_only,0,4,0
+PointNet,TLS,42,human_only,0,5,0
+PointNet,TLS,42,human_only,1,0,0
+PointNet,TLS,42,human_only,1,1,9
+PointNet,TLS,42,human_only,1,2,14
+PointNet,TLS,42,human_only,1,3,0
+PointNet,TLS,42,human_only,1,4,0
+PointNet,TLS,42,human_only,1,5,0
+PointNet,TLS,42,human_only,2,0,0
+PointNet,TLS,42,human_only,2,1,5
+PointNet,TLS,42,human_only,2,2,14
+PointNet,TLS,42,human_only,2,3,0
+PointNet,TLS,42,human_only,2,4,0
+PointNet,TLS,42,human_only,2,5,0
+PointNet,TLS,42,human_only,3,0,0
+PointNet,TLS,42,human_only,3,1,0
+PointNet,TLS,42,human_only,3,2,0
+PointNet,TLS,42,human_only,3,3,0
+PointNet,TLS,42,human_only,3,4,11
+PointNet,TLS,42,human_only,3,5,0
+PointNet,TLS,42,human_only,4,0,0
+PointNet,TLS,42,human_only,4,1,0
+PointNet,TLS,42,human_only,4,2,0
+PointNet,TLS,42,human_only,4,3,0
+PointNet,TLS,42,human_only,4,4,20
+PointNet,TLS,42,human_only,4,5,1
+PointNet,TLS,42,human_only,5,0,0
+PointNet,TLS,42,human_only,5,1,0
+PointNet,TLS,42,human_only,5,2,0
+PointNet,TLS,42,human_only,5,3,0
+PointNet,TLS,42,human_only,5,4,1
+PointNet,TLS,42,human_only,5,5,83
+PointNet,TLS,42,human_plus_pseudo,0,0,15
+PointNet,TLS,42,human_plus_pseudo,0,1,0
+PointNet,TLS,42,human_plus_pseudo,0,2,0
+PointNet,TLS,42,human_plus_pseudo,0,3,0
+PointNet,TLS,42,human_plus_pseudo,0,4,0
+PointNet,TLS,42,human_plus_pseudo,0,5,0
+PointNet,TLS,42,human_plus_pseudo,1,0,7
+PointNet,TLS,42,human_plus_pseudo,1,1,16
+PointNet,TLS,42,human_plus_pseudo,1,2,0
+PointNet,TLS,42,human_plus_pseudo,1,3,0
+PointNet,TLS,42,human_plus_pseudo,1,4,0
+PointNet,TLS,42,human_plus_pseudo,1,5,0
+PointNet,TLS,42,human_plus_pseudo,2,0,2
+PointNet,TLS,42,human_plus_pseudo,2,1,17
+PointNet,TLS,42,human_plus_pseudo,2,2,0
+PointNet,TLS,42,human_plus_pseudo,2,3,0
+PointNet,TLS,42,human_plus_pseudo,2,4,0
+PointNet,TLS,42,human_plus_pseudo,2,5,0
+PointNet,TLS,42,human_plus_pseudo,3,0,0
+PointNet,TLS,42,human_plus_pseudo,3,1,1
+PointNet,TLS,42,human_plus_pseudo,3,2,1
+PointNet,TLS,42,human_plus_pseudo,3,3,9
+PointNet,TLS,42,human_plus_pseudo,3,4,0
+PointNet,TLS,42,human_plus_pseudo,3,5,0
+PointNet,TLS,42,human_plus_pseudo,4,0,0
+PointNet,TLS,42,human_plus_pseudo,4,1,0
+PointNet,TLS,42,human_plus_pseudo,4,2,2
+PointNet,TLS,42,human_plus_pseudo,4,3,10
+PointNet,TLS,42,human_plus_pseudo,4,4,9
+PointNet,TLS,42,human_plus_pseudo,4,5,0
+PointNet,TLS,42,human_plus_pseudo,5,0,0
+PointNet,TLS,42,human_plus_pseudo,5,1,0
+PointNet,TLS,42,human_plus_pseudo,5,2,0
+PointNet,TLS,42,human_plus_pseudo,5,3,0
+PointNet,TLS,42,human_plus_pseudo,5,4,1
+PointNet,TLS,42,human_plus_pseudo,5,5,83
+PointNet,TLS,87,human_only,0,0,14
+PointNet,TLS,87,human_only,0,1,1
+PointNet,TLS,87,human_only,0,2,0
+PointNet,TLS,87,human_only,0,3,0
+PointNet,TLS,87,human_only,0,4,0
+PointNet,TLS,87,human_only,0,5,0
+PointNet,TLS,87,human_only,1,0,1
+PointNet,TLS,87,human_only,1,1,22
+PointNet,TLS,87,human_only,1,2,0
+PointNet,TLS,87,human_only,1,3,0
+PointNet,TLS,87,human_only,1,4,0
+PointNet,TLS,87,human_only,1,5,0
+PointNet,TLS,87,human_only,2,0,2
+PointNet,TLS,87,human_only,2,1,17
+PointNet,TLS,87,human_only,2,2,0
+PointNet,TLS,87,human_only,2,3,0
+PointNet,TLS,87,human_only,2,4,0
+PointNet,TLS,87,human_only,2,5,0
+PointNet,TLS,87,human_only,3,0,0
+PointNet,TLS,87,human_only,3,1,10
+PointNet,TLS,87,human_only,3,2,1
+PointNet,TLS,87,human_only,3,3,0
+PointNet,TLS,87,human_only,3,4,0
+PointNet,TLS,87,human_only,3,5,0
+PointNet,TLS,87,human_only,4,0,12
+PointNet,TLS,87,human_only,4,1,0
+PointNet,TLS,87,human_only,4,2,0
+PointNet,TLS,87,human_only,4,3,0
+PointNet,TLS,87,human_only,4,4,2
+PointNet,TLS,87,human_only,4,5,7
+PointNet,TLS,87,human_only,5,0,0
+PointNet,TLS,87,human_only,5,1,0
+PointNet,TLS,87,human_only,5,2,0
+PointNet,TLS,87,human_only,5,3,0
+PointNet,TLS,87,human_only,5,4,0
+PointNet,TLS,87,human_only,5,5,84
+PointNet,TLS,87,human_plus_pseudo,0,0,9
+PointNet,TLS,87,human_plus_pseudo,0,1,4
+PointNet,TLS,87,human_plus_pseudo,0,2,2
+PointNet,TLS,87,human_plus_pseudo,0,3,0
+PointNet,TLS,87,human_plus_pseudo,0,4,0
+PointNet,TLS,87,human_plus_pseudo,0,5,0
+PointNet,TLS,87,human_plus_pseudo,1,0,0
+PointNet,TLS,87,human_plus_pseudo,1,1,2
+PointNet,TLS,87,human_plus_pseudo,1,2,21
+PointNet,TLS,87,human_plus_pseudo,1,3,0
+PointNet,TLS,87,human_plus_pseudo,1,4,0
+PointNet,TLS,87,human_plus_pseudo,1,5,0
+PointNet,TLS,87,human_plus_pseudo,2,0,0
+PointNet,TLS,87,human_plus_pseudo,2,1,3
+PointNet,TLS,87,human_plus_pseudo,2,2,16
+PointNet,TLS,87,human_plus_pseudo,2,3,0
+PointNet,TLS,87,human_plus_pseudo,2,4,0
+PointNet,TLS,87,human_plus_pseudo,2,5,0
+PointNet,TLS,87,human_plus_pseudo,3,0,0
+PointNet,TLS,87,human_plus_pseudo,3,1,0
+PointNet,TLS,87,human_plus_pseudo,3,2,0
+PointNet,TLS,87,human_plus_pseudo,3,3,11
+PointNet,TLS,87,human_plus_pseudo,3,4,0
+PointNet,TLS,87,human_plus_pseudo,3,5,0
+PointNet,TLS,87,human_plus_pseudo,4,0,0
+PointNet,TLS,87,human_plus_pseudo,4,1,0
+PointNet,TLS,87,human_plus_pseudo,4,2,0
+PointNet,TLS,87,human_plus_pseudo,4,3,18
+PointNet,TLS,87,human_plus_pseudo,4,4,3
+PointNet,TLS,87,human_plus_pseudo,4,5,0
+PointNet,TLS,87,human_plus_pseudo,5,0,0
+PointNet,TLS,87,human_plus_pseudo,5,1,0
+PointNet,TLS,87,human_plus_pseudo,5,2,0
+PointNet,TLS,87,human_plus_pseudo,5,3,0
+PointNet,TLS,87,human_plus_pseudo,5,4,0
+PointNet,TLS,87,human_plus_pseudo,5,5,84
+PointNet,UAV_SERPENTINE,21,human_only,0,0,15
+PointNet,UAV_SERPENTINE,21,human_only,0,1,0
+PointNet,UAV_SERPENTINE,21,human_only,0,2,0
+PointNet,UAV_SERPENTINE,21,human_only,0,3,0
+PointNet,UAV_SERPENTINE,21,human_only,0,4,0
+PointNet,UAV_SERPENTINE,21,human_only,0,5,0
+PointNet,UAV_SERPENTINE,21,human_only,1,0,4
+PointNet,UAV_SERPENTINE,21,human_only,1,1,12
+PointNet,UAV_SERPENTINE,21,human_only,1,2,7
+PointNet,UAV_SERPENTINE,21,human_only,1,3,0
+PointNet,UAV_SERPENTINE,21,human_only,1,4,0
+PointNet,UAV_SERPENTINE,21,human_only,1,5,0
+PointNet,UAV_SERPENTINE,21,human_only,2,0,2
+PointNet,UAV_SERPENTINE,21,human_only,2,1,8
+PointNet,UAV_SERPENTINE,21,human_only,2,2,9
+PointNet,UAV_SERPENTINE,21,human_only,2,3,0
+PointNet,UAV_SERPENTINE,21,human_only,2,4,0
+PointNet,UAV_SERPENTINE,21,human_only,2,5,0
+PointNet,UAV_SERPENTINE,21,human_only,3,0,0
+PointNet,UAV_SERPENTINE,21,human_only,3,1,0
+PointNet,UAV_SERPENTINE,21,human_only,3,2,0
+PointNet,UAV_SERPENTINE,21,human_only,3,3,4
+PointNet,UAV_SERPENTINE,21,human_only,3,4,7
+PointNet,UAV_SERPENTINE,21,human_only,3,5,0
+PointNet,UAV_SERPENTINE,21,human_only,4,0,1
+PointNet,UAV_SERPENTINE,21,human_only,4,1,0
+PointNet,UAV_SERPENTINE,21,human_only,4,2,0
+PointNet,UAV_SERPENTINE,21,human_only,4,3,0
+PointNet,UAV_SERPENTINE,21,human_only,4,4,19
+PointNet,UAV_SERPENTINE,21,human_only,4,5,1
+PointNet,UAV_SERPENTINE,21,human_only,5,0,3
+PointNet,UAV_SERPENTINE,21,human_only,5,1,0
+PointNet,UAV_SERPENTINE,21,human_only,5,2,0
+PointNet,UAV_SERPENTINE,21,human_only,5,3,0
+PointNet,UAV_SERPENTINE,21,human_only,5,4,1
+PointNet,UAV_SERPENTINE,21,human_only,5,5,80
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,0,3
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,1,12
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,2,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,3,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,4,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,0,5,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,0,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,1,23
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,2,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,3,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,4,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,1,5,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,0,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,1,19
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,2,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,3,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,4,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,2,5,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,0,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,1,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,2,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,3,11
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,4,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,3,5,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,0,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,1,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,2,1
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,3,4
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,4,16
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,4,5,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,0,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,1,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,2,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,3,0
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,4,5
+PointNet,UAV_SERPENTINE,21,human_plus_pseudo,5,5,79
+PointNet,UAV_SERPENTINE,42,human_only,0,0,14
+PointNet,UAV_SERPENTINE,42,human_only,0,1,1
+PointNet,UAV_SERPENTINE,42,human_only,0,2,0
+PointNet,UAV_SERPENTINE,42,human_only,0,3,0
+PointNet,UAV_SERPENTINE,42,human_only,0,4,0
+PointNet,UAV_SERPENTINE,42,human_only,0,5,0
+PointNet,UAV_SERPENTINE,42,human_only,1,0,2
+PointNet,UAV_SERPENTINE,42,human_only,1,1,7
+PointNet,UAV_SERPENTINE,42,human_only,1,2,14
+PointNet,UAV_SERPENTINE,42,human_only,1,3,0
+PointNet,UAV_SERPENTINE,42,human_only,1,4,0
+PointNet,UAV_SERPENTINE,42,human_only,1,5,0
+PointNet,UAV_SERPENTINE,42,human_only,2,0,2
+PointNet,UAV_SERPENTINE,42,human_only,2,1,2
+PointNet,UAV_SERPENTINE,42,human_only,2,2,13
+PointNet,UAV_SERPENTINE,42,human_only,2,3,0
+PointNet,UAV_SERPENTINE,42,human_only,2,4,2
+PointNet,UAV_SERPENTINE,42,human_only,2,5,0
+PointNet,UAV_SERPENTINE,42,human_only,3,0,0
+PointNet,UAV_SERPENTINE,42,human_only,3,1,0
+PointNet,UAV_SERPENTINE,42,human_only,3,2,0
+PointNet,UAV_SERPENTINE,42,human_only,3,3,11
+PointNet,UAV_SERPENTINE,42,human_only,3,4,0
+PointNet,UAV_SERPENTINE,42,human_only,3,5,0
+PointNet,UAV_SERPENTINE,42,human_only,4,0,0
+PointNet,UAV_SERPENTINE,42,human_only,4,1,0
+PointNet,UAV_SERPENTINE,42,human_only,4,2,0
+PointNet,UAV_SERPENTINE,42,human_only,4,3,0
+PointNet,UAV_SERPENTINE,42,human_only,4,4,20
+PointNet,UAV_SERPENTINE,42,human_only,4,5,1
+PointNet,UAV_SERPENTINE,42,human_only,5,0,0
+PointNet,UAV_SERPENTINE,42,human_only,5,1,0
+PointNet,UAV_SERPENTINE,42,human_only,5,2,0
+PointNet,UAV_SERPENTINE,42,human_only,5,3,0
+PointNet,UAV_SERPENTINE,42,human_only,5,4,1
+PointNet,UAV_SERPENTINE,42,human_only,5,5,83
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,0,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,1,15
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,2,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,3,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,4,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,0,5,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,0,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,1,23
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,2,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,3,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,4,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,1,5,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,0,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,1,19
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,2,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,3,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,4,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,2,5,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,0,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,1,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,2,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,3,11
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,4,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,3,5,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,0,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,1,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,2,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,3,8
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,4,12
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,4,5,1
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,0,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,1,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,2,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,3,0
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,4,3
+PointNet,UAV_SERPENTINE,42,human_plus_pseudo,5,5,81
+PointNet,UAV_SERPENTINE,87,human_only,0,0,1
+PointNet,UAV_SERPENTINE,87,human_only,0,1,14
+PointNet,UAV_SERPENTINE,87,human_only,0,2,0
+PointNet,UAV_SERPENTINE,87,human_only,0,3,0
+PointNet,UAV_SERPENTINE,87,human_only,0,4,0
+PointNet,UAV_SERPENTINE,87,human_only,0,5,0
+PointNet,UAV_SERPENTINE,87,human_only,1,0,1
+PointNet,UAV_SERPENTINE,87,human_only,1,1,6
+PointNet,UAV_SERPENTINE,87,human_only,1,2,16
+PointNet,UAV_SERPENTINE,87,human_only,1,3,0
+PointNet,UAV_SERPENTINE,87,human_only,1,4,0
+PointNet,UAV_SERPENTINE,87,human_only,1,5,0
+PointNet,UAV_SERPENTINE,87,human_only,2,0,0
+PointNet,UAV_SERPENTINE,87,human_only,2,1,3
+PointNet,UAV_SERPENTINE,87,human_only,2,2,16
+PointNet,UAV_SERPENTINE,87,human_only,2,3,0
+PointNet,UAV_SERPENTINE,87,human_only,2,4,0
+PointNet,UAV_SERPENTINE,87,human_only,2,5,0
+PointNet,UAV_SERPENTINE,87,human_only,3,0,0
+PointNet,UAV_SERPENTINE,87,human_only,3,1,0
+PointNet,UAV_SERPENTINE,87,human_only,3,2,0
+PointNet,UAV_SERPENTINE,87,human_only,3,3,5
+PointNet,UAV_SERPENTINE,87,human_only,3,4,5
+PointNet,UAV_SERPENTINE,87,human_only,3,5,1
+PointNet,UAV_SERPENTINE,87,human_only,4,0,0
+PointNet,UAV_SERPENTINE,87,human_only,4,1,0
+PointNet,UAV_SERPENTINE,87,human_only,4,2,0
+PointNet,UAV_SERPENTINE,87,human_only,4,3,0
+PointNet,UAV_SERPENTINE,87,human_only,4,4,18
+PointNet,UAV_SERPENTINE,87,human_only,4,5,3
+PointNet,UAV_SERPENTINE,87,human_only,5,0,0
+PointNet,UAV_SERPENTINE,87,human_only,5,1,0
+PointNet,UAV_SERPENTINE,87,human_only,5,2,0
+PointNet,UAV_SERPENTINE,87,human_only,5,3,0
+PointNet,UAV_SERPENTINE,87,human_only,5,4,0
+PointNet,UAV_SERPENTINE,87,human_only,5,5,84
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,0,1
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,1,14
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,2,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,3,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,4,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,0,5,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,0,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,1,10
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,2,12
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,3,1
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,4,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,1,5,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,0,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,1,5
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,2,13
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,3,1
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,4,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,2,5,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,0,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,1,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,2,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,3,11
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,4,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,3,5,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,0,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,1,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,2,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,3,4
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,4,17
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,4,5,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,0,4
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,1,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,2,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,3,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,4,0
+PointNet,UAV_SERPENTINE,87,human_plus_pseudo,5,5,80
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,0,15
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,0,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,0,3
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,1,15
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,2,5
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,1,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,0,4
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,1,9
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,2,6
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,2,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,0,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,3,11
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,3,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,0,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,4,20
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,4,5,1
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,0,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_only,5,5,84
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,0,15
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,0,6
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,1,17
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,0,4
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,1,15
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,4,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,0,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,3,5
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,4,6
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,0,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,4,21
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,5,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,0,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,1,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,2,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,3,0
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,4,1
+PointNet,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,5,83
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,0,15
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,1,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,4,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,0,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,0,6
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,1,7
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,2,10
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,4,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,1,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,0,4
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,1,2
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,2,13
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,4,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,2,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,1,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,3,7
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,4,4
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,3,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,1,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,4,21
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,4,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,1,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,4,1
+PointNet,UAV_SERPENTINE_ORBIT,42,human_only,5,5,83
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,0,8
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,1,7
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,4,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,1,23
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,4,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,1,18
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,2,1
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,4,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,1,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,3,11
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,4,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,1,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,3,1
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,4,20
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,5,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,0,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,1,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,2,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,3,0
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,4,3
+PointNet,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,5,81
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,0,14
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,1,1
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,3,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,0,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,0,2
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,1,5
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,2,16
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,3,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,1,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,0,3
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,1,2
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,2,14
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,3,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,2,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,1,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,3,11
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,3,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,1,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,3,1
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,4,19
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,4,5,1
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,1,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,3,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_only,5,5,84
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,0,3
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,1,12
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,3,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,1,21
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,3,2
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,1,10
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,3,9
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,1,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,3,11
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,5,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,1,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,3,2
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,4,18
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,5,1
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,0,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,1,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,2,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,3,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,4,0
+PointNet,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,5,84
+PointNet++,TLS,21,human_only,0,0,15
+PointNet++,TLS,21,human_only,0,1,0
+PointNet++,TLS,21,human_only,0,2,0
+PointNet++,TLS,21,human_only,0,3,0
+PointNet++,TLS,21,human_only,0,4,0
+PointNet++,TLS,21,human_only,0,5,0
+PointNet++,TLS,21,human_only,1,0,2
+PointNet++,TLS,21,human_only,1,1,20
+PointNet++,TLS,21,human_only,1,2,1
+PointNet++,TLS,21,human_only,1,3,0
+PointNet++,TLS,21,human_only,1,4,0
+PointNet++,TLS,21,human_only,1,5,0
+PointNet++,TLS,21,human_only,2,0,3
+PointNet++,TLS,21,human_only,2,1,11
+PointNet++,TLS,21,human_only,2,2,3
+PointNet++,TLS,21,human_only,2,3,2
+PointNet++,TLS,21,human_only,2,4,0
+PointNet++,TLS,21,human_only,2,5,0
+PointNet++,TLS,21,human_only,3,0,0
+PointNet++,TLS,21,human_only,3,1,1
+PointNet++,TLS,21,human_only,3,2,0
+PointNet++,TLS,21,human_only,3,3,9
+PointNet++,TLS,21,human_only,3,4,1
+PointNet++,TLS,21,human_only,3,5,0
+PointNet++,TLS,21,human_only,4,0,0
+PointNet++,TLS,21,human_only,4,1,0
+PointNet++,TLS,21,human_only,4,2,0
+PointNet++,TLS,21,human_only,4,3,1
+PointNet++,TLS,21,human_only,4,4,20
+PointNet++,TLS,21,human_only,4,5,0
+PointNet++,TLS,21,human_only,5,0,0
+PointNet++,TLS,21,human_only,5,1,0
+PointNet++,TLS,21,human_only,5,2,0
+PointNet++,TLS,21,human_only,5,3,0
+PointNet++,TLS,21,human_only,5,4,0
+PointNet++,TLS,21,human_only,5,5,84
+PointNet++,TLS,21,human_plus_pseudo,0,0,13
+PointNet++,TLS,21,human_plus_pseudo,0,1,2
+PointNet++,TLS,21,human_plus_pseudo,0,2,0
+PointNet++,TLS,21,human_plus_pseudo,0,3,0
+PointNet++,TLS,21,human_plus_pseudo,0,4,0
+PointNet++,TLS,21,human_plus_pseudo,0,5,0
+PointNet++,TLS,21,human_plus_pseudo,1,0,1
+PointNet++,TLS,21,human_plus_pseudo,1,1,22
+PointNet++,TLS,21,human_plus_pseudo,1,2,0
+PointNet++,TLS,21,human_plus_pseudo,1,3,0
+PointNet++,TLS,21,human_plus_pseudo,1,4,0
+PointNet++,TLS,21,human_plus_pseudo,1,5,0
+PointNet++,TLS,21,human_plus_pseudo,2,0,1
+PointNet++,TLS,21,human_plus_pseudo,2,1,14
+PointNet++,TLS,21,human_plus_pseudo,2,2,3
+PointNet++,TLS,21,human_plus_pseudo,2,3,0
+PointNet++,TLS,21,human_plus_pseudo,2,4,1
+PointNet++,TLS,21,human_plus_pseudo,2,5,0
+PointNet++,TLS,21,human_plus_pseudo,3,0,0
+PointNet++,TLS,21,human_plus_pseudo,3,1,0
+PointNet++,TLS,21,human_plus_pseudo,3,2,0
+PointNet++,TLS,21,human_plus_pseudo,3,3,8
+PointNet++,TLS,21,human_plus_pseudo,3,4,3
+PointNet++,TLS,21,human_plus_pseudo,3,5,0
+PointNet++,TLS,21,human_plus_pseudo,4,0,0
+PointNet++,TLS,21,human_plus_pseudo,4,1,0
+PointNet++,TLS,21,human_plus_pseudo,4,2,0
+PointNet++,TLS,21,human_plus_pseudo,4,3,1
+PointNet++,TLS,21,human_plus_pseudo,4,4,20
+PointNet++,TLS,21,human_plus_pseudo,4,5,0
+PointNet++,TLS,21,human_plus_pseudo,5,0,0
+PointNet++,TLS,21,human_plus_pseudo,5,1,0
+PointNet++,TLS,21,human_plus_pseudo,5,2,1
+PointNet++,TLS,21,human_plus_pseudo,5,3,0
+PointNet++,TLS,21,human_plus_pseudo,5,4,3
+PointNet++,TLS,21,human_plus_pseudo,5,5,80
+PointNet++,TLS,42,human_only,0,0,15
+PointNet++,TLS,42,human_only,0,1,0
+PointNet++,TLS,42,human_only,0,2,0
+PointNet++,TLS,42,human_only,0,3,0
+PointNet++,TLS,42,human_only,0,4,0
+PointNet++,TLS,42,human_only,0,5,0
+PointNet++,TLS,42,human_only,1,0,2
+PointNet++,TLS,42,human_only,1,1,17
+PointNet++,TLS,42,human_only,1,2,4
+PointNet++,TLS,42,human_only,1,3,0
+PointNet++,TLS,42,human_only,1,4,0
+PointNet++,TLS,42,human_only,1,5,0
+PointNet++,TLS,42,human_only,2,0,3
+PointNet++,TLS,42,human_only,2,1,8
+PointNet++,TLS,42,human_only,2,2,8
+PointNet++,TLS,42,human_only,2,3,0
+PointNet++,TLS,42,human_only,2,4,0
+PointNet++,TLS,42,human_only,2,5,0
+PointNet++,TLS,42,human_only,3,0,0
+PointNet++,TLS,42,human_only,3,1,0
+PointNet++,TLS,42,human_only,3,2,0
+PointNet++,TLS,42,human_only,3,3,9
+PointNet++,TLS,42,human_only,3,4,2
+PointNet++,TLS,42,human_only,3,5,0
+PointNet++,TLS,42,human_only,4,0,1
+PointNet++,TLS,42,human_only,4,1,0
+PointNet++,TLS,42,human_only,4,2,0
+PointNet++,TLS,42,human_only,4,3,0
+PointNet++,TLS,42,human_only,4,4,20
+PointNet++,TLS,42,human_only,4,5,0
+PointNet++,TLS,42,human_only,5,0,0
+PointNet++,TLS,42,human_only,5,1,0
+PointNet++,TLS,42,human_only,5,2,0
+PointNet++,TLS,42,human_only,5,3,0
+PointNet++,TLS,42,human_only,5,4,1
+PointNet++,TLS,42,human_only,5,5,83
+PointNet++,TLS,42,human_plus_pseudo,0,0,15
+PointNet++,TLS,42,human_plus_pseudo,0,1,0
+PointNet++,TLS,42,human_plus_pseudo,0,2,0
+PointNet++,TLS,42,human_plus_pseudo,0,3,0
+PointNet++,TLS,42,human_plus_pseudo,0,4,0
+PointNet++,TLS,42,human_plus_pseudo,0,5,0
+PointNet++,TLS,42,human_plus_pseudo,1,0,2
+PointNet++,TLS,42,human_plus_pseudo,1,1,14
+PointNet++,TLS,42,human_plus_pseudo,1,2,5
+PointNet++,TLS,42,human_plus_pseudo,1,3,1
+PointNet++,TLS,42,human_plus_pseudo,1,4,1
+PointNet++,TLS,42,human_plus_pseudo,1,5,0
+PointNet++,TLS,42,human_plus_pseudo,2,0,3
+PointNet++,TLS,42,human_plus_pseudo,2,1,8
+PointNet++,TLS,42,human_plus_pseudo,2,2,4
+PointNet++,TLS,42,human_plus_pseudo,2,3,4
+PointNet++,TLS,42,human_plus_pseudo,2,4,0
+PointNet++,TLS,42,human_plus_pseudo,2,5,0
+PointNet++,TLS,42,human_plus_pseudo,3,0,0
+PointNet++,TLS,42,human_plus_pseudo,3,1,0
+PointNet++,TLS,42,human_plus_pseudo,3,2,0
+PointNet++,TLS,42,human_plus_pseudo,3,3,11
+PointNet++,TLS,42,human_plus_pseudo,3,4,0
+PointNet++,TLS,42,human_plus_pseudo,3,5,0
+PointNet++,TLS,42,human_plus_pseudo,4,0,0
+PointNet++,TLS,42,human_plus_pseudo,4,1,0
+PointNet++,TLS,42,human_plus_pseudo,4,2,0
+PointNet++,TLS,42,human_plus_pseudo,4,3,1
+PointNet++,TLS,42,human_plus_pseudo,4,4,20
+PointNet++,TLS,42,human_plus_pseudo,4,5,0
+PointNet++,TLS,42,human_plus_pseudo,5,0,0
+PointNet++,TLS,42,human_plus_pseudo,5,1,0
+PointNet++,TLS,42,human_plus_pseudo,5,2,1
+PointNet++,TLS,42,human_plus_pseudo,5,3,0
+PointNet++,TLS,42,human_plus_pseudo,5,4,1
+PointNet++,TLS,42,human_plus_pseudo,5,5,82
+PointNet++,TLS,87,human_only,0,0,14
+PointNet++,TLS,87,human_only,0,1,1
+PointNet++,TLS,87,human_only,0,2,0
+PointNet++,TLS,87,human_only,0,3,0
+PointNet++,TLS,87,human_only,0,4,0
+PointNet++,TLS,87,human_only,0,5,0
+PointNet++,TLS,87,human_only,1,0,1
+PointNet++,TLS,87,human_only,1,1,19
+PointNet++,TLS,87,human_only,1,2,3
+PointNet++,TLS,87,human_only,1,3,0
+PointNet++,TLS,87,human_only,1,4,0
+PointNet++,TLS,87,human_only,1,5,0
+PointNet++,TLS,87,human_only,2,0,1
+PointNet++,TLS,87,human_only,2,1,10
+PointNet++,TLS,87,human_only,2,2,7
+PointNet++,TLS,87,human_only,2,3,0
+PointNet++,TLS,87,human_only,2,4,1
+PointNet++,TLS,87,human_only,2,5,0
+PointNet++,TLS,87,human_only,3,0,0
+PointNet++,TLS,87,human_only,3,1,0
+PointNet++,TLS,87,human_only,3,2,1
+PointNet++,TLS,87,human_only,3,3,9
+PointNet++,TLS,87,human_only,3,4,1
+PointNet++,TLS,87,human_only,3,5,0
+PointNet++,TLS,87,human_only,4,0,0
+PointNet++,TLS,87,human_only,4,1,0
+PointNet++,TLS,87,human_only,4,2,0
+PointNet++,TLS,87,human_only,4,3,0
+PointNet++,TLS,87,human_only,4,4,20
+PointNet++,TLS,87,human_only,4,5,1
+PointNet++,TLS,87,human_only,5,0,0
+PointNet++,TLS,87,human_only,5,1,0
+PointNet++,TLS,87,human_only,5,2,0
+PointNet++,TLS,87,human_only,5,3,0
+PointNet++,TLS,87,human_only,5,4,0
+PointNet++,TLS,87,human_only,5,5,84
+PointNet++,TLS,87,human_plus_pseudo,0,0,15
+PointNet++,TLS,87,human_plus_pseudo,0,1,0
+PointNet++,TLS,87,human_plus_pseudo,0,2,0
+PointNet++,TLS,87,human_plus_pseudo,0,3,0
+PointNet++,TLS,87,human_plus_pseudo,0,4,0
+PointNet++,TLS,87,human_plus_pseudo,0,5,0
+PointNet++,TLS,87,human_plus_pseudo,1,0,2
+PointNet++,TLS,87,human_plus_pseudo,1,1,19
+PointNet++,TLS,87,human_plus_pseudo,1,2,2
+PointNet++,TLS,87,human_plus_pseudo,1,3,0
+PointNet++,TLS,87,human_plus_pseudo,1,4,0
+PointNet++,TLS,87,human_plus_pseudo,1,5,0
+PointNet++,TLS,87,human_plus_pseudo,2,0,2
+PointNet++,TLS,87,human_plus_pseudo,2,1,13
+PointNet++,TLS,87,human_plus_pseudo,2,2,1
+PointNet++,TLS,87,human_plus_pseudo,2,3,0
+PointNet++,TLS,87,human_plus_pseudo,2,4,3
+PointNet++,TLS,87,human_plus_pseudo,2,5,0
+PointNet++,TLS,87,human_plus_pseudo,3,0,0
+PointNet++,TLS,87,human_plus_pseudo,3,1,1
+PointNet++,TLS,87,human_plus_pseudo,3,2,0
+PointNet++,TLS,87,human_plus_pseudo,3,3,7
+PointNet++,TLS,87,human_plus_pseudo,3,4,1
+PointNet++,TLS,87,human_plus_pseudo,3,5,2
+PointNet++,TLS,87,human_plus_pseudo,4,0,1
+PointNet++,TLS,87,human_plus_pseudo,4,1,0
+PointNet++,TLS,87,human_plus_pseudo,4,2,0
+PointNet++,TLS,87,human_plus_pseudo,4,3,0
+PointNet++,TLS,87,human_plus_pseudo,4,4,17
+PointNet++,TLS,87,human_plus_pseudo,4,5,3
+PointNet++,TLS,87,human_plus_pseudo,5,0,0
+PointNet++,TLS,87,human_plus_pseudo,5,1,0
+PointNet++,TLS,87,human_plus_pseudo,5,2,0
+PointNet++,TLS,87,human_plus_pseudo,5,3,0
+PointNet++,TLS,87,human_plus_pseudo,5,4,0
+PointNet++,TLS,87,human_plus_pseudo,5,5,84
+PointNet++,UAV_SERPENTINE,21,human_only,0,0,13
+PointNet++,UAV_SERPENTINE,21,human_only,0,1,1
+PointNet++,UAV_SERPENTINE,21,human_only,0,2,1
+PointNet++,UAV_SERPENTINE,21,human_only,0,3,0
+PointNet++,UAV_SERPENTINE,21,human_only,0,4,0
+PointNet++,UAV_SERPENTINE,21,human_only,0,5,0
+PointNet++,UAV_SERPENTINE,21,human_only,1,0,2
+PointNet++,UAV_SERPENTINE,21,human_only,1,1,11
+PointNet++,UAV_SERPENTINE,21,human_only,1,2,10
+PointNet++,UAV_SERPENTINE,21,human_only,1,3,0
+PointNet++,UAV_SERPENTINE,21,human_only,1,4,0
+PointNet++,UAV_SERPENTINE,21,human_only,1,5,0
+PointNet++,UAV_SERPENTINE,21,human_only,2,0,2
+PointNet++,UAV_SERPENTINE,21,human_only,2,1,9
+PointNet++,UAV_SERPENTINE,21,human_only,2,2,8
+PointNet++,UAV_SERPENTINE,21,human_only,2,3,0
+PointNet++,UAV_SERPENTINE,21,human_only,2,4,0
+PointNet++,UAV_SERPENTINE,21,human_only,2,5,0
+PointNet++,UAV_SERPENTINE,21,human_only,3,0,0
+PointNet++,UAV_SERPENTINE,21,human_only,3,1,0
+PointNet++,UAV_SERPENTINE,21,human_only,3,2,0
+PointNet++,UAV_SERPENTINE,21,human_only,3,3,11
+PointNet++,UAV_SERPENTINE,21,human_only,3,4,0
+PointNet++,UAV_SERPENTINE,21,human_only,3,5,0
+PointNet++,UAV_SERPENTINE,21,human_only,4,0,0
+PointNet++,UAV_SERPENTINE,21,human_only,4,1,0
+PointNet++,UAV_SERPENTINE,21,human_only,4,2,1
+PointNet++,UAV_SERPENTINE,21,human_only,4,3,0
+PointNet++,UAV_SERPENTINE,21,human_only,4,4,20
+PointNet++,UAV_SERPENTINE,21,human_only,4,5,0
+PointNet++,UAV_SERPENTINE,21,human_only,5,0,0
+PointNet++,UAV_SERPENTINE,21,human_only,5,1,0
+PointNet++,UAV_SERPENTINE,21,human_only,5,2,0
+PointNet++,UAV_SERPENTINE,21,human_only,5,3,0
+PointNet++,UAV_SERPENTINE,21,human_only,5,4,1
+PointNet++,UAV_SERPENTINE,21,human_only,5,5,83
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,0,0,9
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,0,1,6
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,0,2,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,0,3,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,0,4,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,0,5,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,1,0,1
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,1,1,20
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,1,2,2
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,1,3,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,1,4,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,1,5,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,2,0,2
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,2,1,14
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,2,2,3
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,2,3,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,2,4,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,2,5,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,3,0,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,3,1,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,3,2,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,3,3,11
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,3,4,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,3,5,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,4,0,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,4,1,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,4,2,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,4,3,1
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,4,4,20
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,4,5,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,5,0,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,5,1,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,5,2,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,5,3,0
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,5,4,2
+PointNet++,UAV_SERPENTINE,21,human_plus_pseudo,5,5,82
+PointNet++,UAV_SERPENTINE,42,human_only,0,0,15
+PointNet++,UAV_SERPENTINE,42,human_only,0,1,0
+PointNet++,UAV_SERPENTINE,42,human_only,0,2,0
+PointNet++,UAV_SERPENTINE,42,human_only,0,3,0
+PointNet++,UAV_SERPENTINE,42,human_only,0,4,0
+PointNet++,UAV_SERPENTINE,42,human_only,0,5,0
+PointNet++,UAV_SERPENTINE,42,human_only,1,0,3
+PointNet++,UAV_SERPENTINE,42,human_only,1,1,15
+PointNet++,UAV_SERPENTINE,42,human_only,1,2,5
+PointNet++,UAV_SERPENTINE,42,human_only,1,3,0
+PointNet++,UAV_SERPENTINE,42,human_only,1,4,0
+PointNet++,UAV_SERPENTINE,42,human_only,1,5,0
+PointNet++,UAV_SERPENTINE,42,human_only,2,0,3
+PointNet++,UAV_SERPENTINE,42,human_only,2,1,5
+PointNet++,UAV_SERPENTINE,42,human_only,2,2,10
+PointNet++,UAV_SERPENTINE,42,human_only,2,3,1
+PointNet++,UAV_SERPENTINE,42,human_only,2,4,0
+PointNet++,UAV_SERPENTINE,42,human_only,2,5,0
+PointNet++,UAV_SERPENTINE,42,human_only,3,0,0
+PointNet++,UAV_SERPENTINE,42,human_only,3,1,0
+PointNet++,UAV_SERPENTINE,42,human_only,3,2,0
+PointNet++,UAV_SERPENTINE,42,human_only,3,3,11
+PointNet++,UAV_SERPENTINE,42,human_only,3,4,0
+PointNet++,UAV_SERPENTINE,42,human_only,3,5,0
+PointNet++,UAV_SERPENTINE,42,human_only,4,0,0
+PointNet++,UAV_SERPENTINE,42,human_only,4,1,0
+PointNet++,UAV_SERPENTINE,42,human_only,4,2,0
+PointNet++,UAV_SERPENTINE,42,human_only,4,3,0
+PointNet++,UAV_SERPENTINE,42,human_only,4,4,21
+PointNet++,UAV_SERPENTINE,42,human_only,4,5,0
+PointNet++,UAV_SERPENTINE,42,human_only,5,0,0
+PointNet++,UAV_SERPENTINE,42,human_only,5,1,0
+PointNet++,UAV_SERPENTINE,42,human_only,5,2,0
+PointNet++,UAV_SERPENTINE,42,human_only,5,3,0
+PointNet++,UAV_SERPENTINE,42,human_only,5,4,2
+PointNet++,UAV_SERPENTINE,42,human_only,5,5,82
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,0,0,14
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,0,1,1
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,0,2,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,0,3,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,0,4,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,0,5,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,1,0,1
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,1,1,19
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,1,2,3
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,1,3,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,1,4,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,1,5,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,2,0,1
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,2,1,15
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,2,2,3
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,2,3,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,2,4,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,2,5,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,3,0,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,3,1,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,3,2,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,3,3,8
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,3,4,3
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,3,5,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,4,0,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,4,1,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,4,2,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,4,3,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,4,4,21
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,4,5,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,5,0,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,5,1,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,5,2,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,5,3,0
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,5,4,1
+PointNet++,UAV_SERPENTINE,42,human_plus_pseudo,5,5,83
+PointNet++,UAV_SERPENTINE,87,human_only,0,0,15
+PointNet++,UAV_SERPENTINE,87,human_only,0,1,0
+PointNet++,UAV_SERPENTINE,87,human_only,0,2,0
+PointNet++,UAV_SERPENTINE,87,human_only,0,3,0
+PointNet++,UAV_SERPENTINE,87,human_only,0,4,0
+PointNet++,UAV_SERPENTINE,87,human_only,0,5,0
+PointNet++,UAV_SERPENTINE,87,human_only,1,0,8
+PointNet++,UAV_SERPENTINE,87,human_only,1,1,4
+PointNet++,UAV_SERPENTINE,87,human_only,1,2,11
+PointNet++,UAV_SERPENTINE,87,human_only,1,3,0
+PointNet++,UAV_SERPENTINE,87,human_only,1,4,0
+PointNet++,UAV_SERPENTINE,87,human_only,1,5,0
+PointNet++,UAV_SERPENTINE,87,human_only,2,0,4
+PointNet++,UAV_SERPENTINE,87,human_only,2,1,1
+PointNet++,UAV_SERPENTINE,87,human_only,2,2,14
+PointNet++,UAV_SERPENTINE,87,human_only,2,3,0
+PointNet++,UAV_SERPENTINE,87,human_only,2,4,0
+PointNet++,UAV_SERPENTINE,87,human_only,2,5,0
+PointNet++,UAV_SERPENTINE,87,human_only,3,0,0
+PointNet++,UAV_SERPENTINE,87,human_only,3,1,0
+PointNet++,UAV_SERPENTINE,87,human_only,3,2,0
+PointNet++,UAV_SERPENTINE,87,human_only,3,3,11
+PointNet++,UAV_SERPENTINE,87,human_only,3,4,0
+PointNet++,UAV_SERPENTINE,87,human_only,3,5,0
+PointNet++,UAV_SERPENTINE,87,human_only,4,0,0
+PointNet++,UAV_SERPENTINE,87,human_only,4,1,0
+PointNet++,UAV_SERPENTINE,87,human_only,4,2,1
+PointNet++,UAV_SERPENTINE,87,human_only,4,3,7
+PointNet++,UAV_SERPENTINE,87,human_only,4,4,12
+PointNet++,UAV_SERPENTINE,87,human_only,4,5,1
+PointNet++,UAV_SERPENTINE,87,human_only,5,0,0
+PointNet++,UAV_SERPENTINE,87,human_only,5,1,0
+PointNet++,UAV_SERPENTINE,87,human_only,5,2,1
+PointNet++,UAV_SERPENTINE,87,human_only,5,3,0
+PointNet++,UAV_SERPENTINE,87,human_only,5,4,1
+PointNet++,UAV_SERPENTINE,87,human_only,5,5,82
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,0,0,15
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,0,1,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,0,2,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,0,3,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,0,4,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,0,5,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,1,0,3
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,1,1,17
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,1,2,3
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,1,3,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,1,4,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,1,5,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,2,0,3
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,2,1,13
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,2,2,3
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,2,3,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,2,4,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,2,5,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,3,0,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,3,1,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,3,2,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,3,3,9
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,3,4,2
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,3,5,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,4,0,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,4,1,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,4,2,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,4,3,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,4,4,21
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,4,5,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,5,0,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,5,1,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,5,2,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,5,3,0
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,5,4,2
+PointNet++,UAV_SERPENTINE,87,human_plus_pseudo,5,5,82
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,0,0,14
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,0,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,0,2,1
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,0,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,0,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,0,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,1,0,1
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,1,1,10
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,1,2,12
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,1,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,1,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,1,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,2,0,2
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,2,1,4
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,2,2,13
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,2,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,2,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,2,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,3,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,3,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,3,2,1
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,3,3,10
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,3,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,3,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,4,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,4,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,4,2,1
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,4,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,4,4,20
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,4,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,5,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,5,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,5,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,5,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,5,4,1
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_only,5,5,83
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,0,10
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,1,4
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,2,1
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,1,16
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,2,7
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,1,11
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,2,8
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,3,11
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,3,1
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,4,20
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,5,84
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,0,0,15
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,0,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,0,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,0,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,0,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,0,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,1,0,3
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,1,1,13
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,1,2,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,1,3,6
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,1,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,1,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,2,0,4
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,2,1,7
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,2,2,3
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,2,3,4
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,2,4,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,2,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,3,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,3,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,3,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,3,3,10
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,3,4,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,3,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,4,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,4,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,4,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,4,3,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,4,4,20
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,4,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,5,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,5,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,5,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,5,3,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,5,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_only,5,5,83
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,0,15
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,0,3
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,1,17
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,2,2
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,3,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,0,3
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,1,5
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,2,11
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,3,11
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,3,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,4,18
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,5,2
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,4,1
+PointNet++,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,5,83
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,0,0,13
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,0,1,2
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,0,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,0,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,0,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,0,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,1,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,1,1,16
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,1,2,7
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,1,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,1,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,1,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,2,0,1
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,2,1,6
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,2,2,12
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,2,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,2,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,2,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,3,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,3,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,3,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,3,3,11
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,3,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,3,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,4,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,4,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,4,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,4,3,1
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,4,4,20
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,4,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,5,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,5,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,5,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,5,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,5,4,3
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_only,5,5,81
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,0,15
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,0,2
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,1,14
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,2,7
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,0,3
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,1,7
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,2,9
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,4,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,3,9
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,4,2
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,3,1
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,4,20
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,5,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,0,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,1,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,2,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,3,0
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,4,2
+PointNet++,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,5,82
+Point Transformer,TLS,21,human_only,0,0,14
+Point Transformer,TLS,21,human_only,0,1,1
+Point Transformer,TLS,21,human_only,0,2,0
+Point Transformer,TLS,21,human_only,0,3,0
+Point Transformer,TLS,21,human_only,0,4,0
+Point Transformer,TLS,21,human_only,0,5,0
+Point Transformer,TLS,21,human_only,1,0,1
+Point Transformer,TLS,21,human_only,1,1,15
+Point Transformer,TLS,21,human_only,1,2,7
+Point Transformer,TLS,21,human_only,1,3,0
+Point Transformer,TLS,21,human_only,1,4,0
+Point Transformer,TLS,21,human_only,1,5,0
+Point Transformer,TLS,21,human_only,2,0,2
+Point Transformer,TLS,21,human_only,2,1,5
+Point Transformer,TLS,21,human_only,2,2,12
+Point Transformer,TLS,21,human_only,2,3,0
+Point Transformer,TLS,21,human_only,2,4,0
+Point Transformer,TLS,21,human_only,2,5,0
+Point Transformer,TLS,21,human_only,3,0,0
+Point Transformer,TLS,21,human_only,3,1,0
+Point Transformer,TLS,21,human_only,3,2,0
+Point Transformer,TLS,21,human_only,3,3,5
+Point Transformer,TLS,21,human_only,3,4,6
+Point Transformer,TLS,21,human_only,3,5,0
+Point Transformer,TLS,21,human_only,4,0,2
+Point Transformer,TLS,21,human_only,4,1,0
+Point Transformer,TLS,21,human_only,4,2,0
+Point Transformer,TLS,21,human_only,4,3,0
+Point Transformer,TLS,21,human_only,4,4,19
+Point Transformer,TLS,21,human_only,4,5,0
+Point Transformer,TLS,21,human_only,5,0,0
+Point Transformer,TLS,21,human_only,5,1,0
+Point Transformer,TLS,21,human_only,5,2,0
+Point Transformer,TLS,21,human_only,5,3,0
+Point Transformer,TLS,21,human_only,5,4,0
+Point Transformer,TLS,21,human_only,5,5,84
+Point Transformer,TLS,21,human_plus_pseudo,0,0,8
+Point Transformer,TLS,21,human_plus_pseudo,0,1,6
+Point Transformer,TLS,21,human_plus_pseudo,0,2,1
+Point Transformer,TLS,21,human_plus_pseudo,0,3,0
+Point Transformer,TLS,21,human_plus_pseudo,0,4,0
+Point Transformer,TLS,21,human_plus_pseudo,0,5,0
+Point Transformer,TLS,21,human_plus_pseudo,1,0,0
+Point Transformer,TLS,21,human_plus_pseudo,1,1,17
+Point Transformer,TLS,21,human_plus_pseudo,1,2,6
+Point Transformer,TLS,21,human_plus_pseudo,1,3,0
+Point Transformer,TLS,21,human_plus_pseudo,1,4,0
+Point Transformer,TLS,21,human_plus_pseudo,1,5,0
+Point Transformer,TLS,21,human_plus_pseudo,2,0,1
+Point Transformer,TLS,21,human_plus_pseudo,2,1,10
+Point Transformer,TLS,21,human_plus_pseudo,2,2,8
+Point Transformer,TLS,21,human_plus_pseudo,2,3,0
+Point Transformer,TLS,21,human_plus_pseudo,2,4,0
+Point Transformer,TLS,21,human_plus_pseudo,2,5,0
+Point Transformer,TLS,21,human_plus_pseudo,3,0,0
+Point Transformer,TLS,21,human_plus_pseudo,3,1,0
+Point Transformer,TLS,21,human_plus_pseudo,3,2,0
+Point Transformer,TLS,21,human_plus_pseudo,3,3,11
+Point Transformer,TLS,21,human_plus_pseudo,3,4,0
+Point Transformer,TLS,21,human_plus_pseudo,3,5,0
+Point Transformer,TLS,21,human_plus_pseudo,4,0,0
+Point Transformer,TLS,21,human_plus_pseudo,4,1,0
+Point Transformer,TLS,21,human_plus_pseudo,4,2,1
+Point Transformer,TLS,21,human_plus_pseudo,4,3,0
+Point Transformer,TLS,21,human_plus_pseudo,4,4,20
+Point Transformer,TLS,21,human_plus_pseudo,4,5,0
+Point Transformer,TLS,21,human_plus_pseudo,5,0,0
+Point Transformer,TLS,21,human_plus_pseudo,5,1,0
+Point Transformer,TLS,21,human_plus_pseudo,5,2,0
+Point Transformer,TLS,21,human_plus_pseudo,5,3,0
+Point Transformer,TLS,21,human_plus_pseudo,5,4,0
+Point Transformer,TLS,21,human_plus_pseudo,5,5,84
+Point Transformer,TLS,42,human_only,0,0,14
+Point Transformer,TLS,42,human_only,0,1,1
+Point Transformer,TLS,42,human_only,0,2,0
+Point Transformer,TLS,42,human_only,0,3,0
+Point Transformer,TLS,42,human_only,0,4,0
+Point Transformer,TLS,42,human_only,0,5,0
+Point Transformer,TLS,42,human_only,1,0,2
+Point Transformer,TLS,42,human_only,1,1,17
+Point Transformer,TLS,42,human_only,1,2,4
+Point Transformer,TLS,42,human_only,1,3,0
+Point Transformer,TLS,42,human_only,1,4,0
+Point Transformer,TLS,42,human_only,1,5,0
+Point Transformer,TLS,42,human_only,2,0,2
+Point Transformer,TLS,42,human_only,2,1,11
+Point Transformer,TLS,42,human_only,2,2,6
+Point Transformer,TLS,42,human_only,2,3,0
+Point Transformer,TLS,42,human_only,2,4,0
+Point Transformer,TLS,42,human_only,2,5,0
+Point Transformer,TLS,42,human_only,3,0,0
+Point Transformer,TLS,42,human_only,3,1,0
+Point Transformer,TLS,42,human_only,3,2,0
+Point Transformer,TLS,42,human_only,3,3,11
+Point Transformer,TLS,42,human_only,3,4,0
+Point Transformer,TLS,42,human_only,3,5,0
+Point Transformer,TLS,42,human_only,4,0,0
+Point Transformer,TLS,42,human_only,4,1,0
+Point Transformer,TLS,42,human_only,4,2,0
+Point Transformer,TLS,42,human_only,4,3,2
+Point Transformer,TLS,42,human_only,4,4,19
+Point Transformer,TLS,42,human_only,4,5,0
+Point Transformer,TLS,42,human_only,5,0,0
+Point Transformer,TLS,42,human_only,5,1,0
+Point Transformer,TLS,42,human_only,5,2,0
+Point Transformer,TLS,42,human_only,5,3,0
+Point Transformer,TLS,42,human_only,5,4,0
+Point Transformer,TLS,42,human_only,5,5,84
+Point Transformer,TLS,42,human_plus_pseudo,0,0,12
+Point Transformer,TLS,42,human_plus_pseudo,0,1,3
+Point Transformer,TLS,42,human_plus_pseudo,0,2,0
+Point Transformer,TLS,42,human_plus_pseudo,0,3,0
+Point Transformer,TLS,42,human_plus_pseudo,0,4,0
+Point Transformer,TLS,42,human_plus_pseudo,0,5,0
+Point Transformer,TLS,42,human_plus_pseudo,1,0,1
+Point Transformer,TLS,42,human_plus_pseudo,1,1,11
+Point Transformer,TLS,42,human_plus_pseudo,1,2,11
+Point Transformer,TLS,42,human_plus_pseudo,1,3,0
+Point Transformer,TLS,42,human_plus_pseudo,1,4,0
+Point Transformer,TLS,42,human_plus_pseudo,1,5,0
+Point Transformer,TLS,42,human_plus_pseudo,2,0,2
+Point Transformer,TLS,42,human_plus_pseudo,2,1,5
+Point Transformer,TLS,42,human_plus_pseudo,2,2,12
+Point Transformer,TLS,42,human_plus_pseudo,2,3,0
+Point Transformer,TLS,42,human_plus_pseudo,2,4,0
+Point Transformer,TLS,42,human_plus_pseudo,2,5,0
+Point Transformer,TLS,42,human_plus_pseudo,3,0,0
+Point Transformer,TLS,42,human_plus_pseudo,3,1,0
+Point Transformer,TLS,42,human_plus_pseudo,3,2,0
+Point Transformer,TLS,42,human_plus_pseudo,3,3,11
+Point Transformer,TLS,42,human_plus_pseudo,3,4,0
+Point Transformer,TLS,42,human_plus_pseudo,3,5,0
+Point Transformer,TLS,42,human_plus_pseudo,4,0,0
+Point Transformer,TLS,42,human_plus_pseudo,4,1,1
+Point Transformer,TLS,42,human_plus_pseudo,4,2,0
+Point Transformer,TLS,42,human_plus_pseudo,4,3,2
+Point Transformer,TLS,42,human_plus_pseudo,4,4,18
+Point Transformer,TLS,42,human_plus_pseudo,4,5,0
+Point Transformer,TLS,42,human_plus_pseudo,5,0,0
+Point Transformer,TLS,42,human_plus_pseudo,5,1,0
+Point Transformer,TLS,42,human_plus_pseudo,5,2,0
+Point Transformer,TLS,42,human_plus_pseudo,5,3,0
+Point Transformer,TLS,42,human_plus_pseudo,5,4,5
+Point Transformer,TLS,42,human_plus_pseudo,5,5,79
+Point Transformer,TLS,87,human_only,0,0,12
+Point Transformer,TLS,87,human_only,0,1,2
+Point Transformer,TLS,87,human_only,0,2,1
+Point Transformer,TLS,87,human_only,0,3,0
+Point Transformer,TLS,87,human_only,0,4,0
+Point Transformer,TLS,87,human_only,0,5,0
+Point Transformer,TLS,87,human_only,1,0,1
+Point Transformer,TLS,87,human_only,1,1,9
+Point Transformer,TLS,87,human_only,1,2,13
+Point Transformer,TLS,87,human_only,1,3,0
+Point Transformer,TLS,87,human_only,1,4,0
+Point Transformer,TLS,87,human_only,1,5,0
+Point Transformer,TLS,87,human_only,2,0,2
+Point Transformer,TLS,87,human_only,2,1,3
+Point Transformer,TLS,87,human_only,2,2,14
+Point Transformer,TLS,87,human_only,2,3,0
+Point Transformer,TLS,87,human_only,2,4,0
+Point Transformer,TLS,87,human_only,2,5,0
+Point Transformer,TLS,87,human_only,3,0,0
+Point Transformer,TLS,87,human_only,3,1,0
+Point Transformer,TLS,87,human_only,3,2,0
+Point Transformer,TLS,87,human_only,3,3,11
+Point Transformer,TLS,87,human_only,3,4,0
+Point Transformer,TLS,87,human_only,3,5,0
+Point Transformer,TLS,87,human_only,4,0,0
+Point Transformer,TLS,87,human_only,4,1,0
+Point Transformer,TLS,87,human_only,4,2,0
+Point Transformer,TLS,87,human_only,4,3,1
+Point Transformer,TLS,87,human_only,4,4,20
+Point Transformer,TLS,87,human_only,4,5,0
+Point Transformer,TLS,87,human_only,5,0,0
+Point Transformer,TLS,87,human_only,5,1,0
+Point Transformer,TLS,87,human_only,5,2,0
+Point Transformer,TLS,87,human_only,5,3,0
+Point Transformer,TLS,87,human_only,5,4,1
+Point Transformer,TLS,87,human_only,5,5,83
+Point Transformer,TLS,87,human_plus_pseudo,0,0,15
+Point Transformer,TLS,87,human_plus_pseudo,0,1,0
+Point Transformer,TLS,87,human_plus_pseudo,0,2,0
+Point Transformer,TLS,87,human_plus_pseudo,0,3,0
+Point Transformer,TLS,87,human_plus_pseudo,0,4,0
+Point Transformer,TLS,87,human_plus_pseudo,0,5,0
+Point Transformer,TLS,87,human_plus_pseudo,1,0,2
+Point Transformer,TLS,87,human_plus_pseudo,1,1,16
+Point Transformer,TLS,87,human_plus_pseudo,1,2,5
+Point Transformer,TLS,87,human_plus_pseudo,1,3,0
+Point Transformer,TLS,87,human_plus_pseudo,1,4,0
+Point Transformer,TLS,87,human_plus_pseudo,1,5,0
+Point Transformer,TLS,87,human_plus_pseudo,2,0,3
+Point Transformer,TLS,87,human_plus_pseudo,2,1,8
+Point Transformer,TLS,87,human_plus_pseudo,2,2,8
+Point Transformer,TLS,87,human_plus_pseudo,2,3,0
+Point Transformer,TLS,87,human_plus_pseudo,2,4,0
+Point Transformer,TLS,87,human_plus_pseudo,2,5,0
+Point Transformer,TLS,87,human_plus_pseudo,3,0,0
+Point Transformer,TLS,87,human_plus_pseudo,3,1,0
+Point Transformer,TLS,87,human_plus_pseudo,3,2,0
+Point Transformer,TLS,87,human_plus_pseudo,3,3,11
+Point Transformer,TLS,87,human_plus_pseudo,3,4,0
+Point Transformer,TLS,87,human_plus_pseudo,3,5,0
+Point Transformer,TLS,87,human_plus_pseudo,4,0,0
+Point Transformer,TLS,87,human_plus_pseudo,4,1,0
+Point Transformer,TLS,87,human_plus_pseudo,4,2,0
+Point Transformer,TLS,87,human_plus_pseudo,4,3,1
+Point Transformer,TLS,87,human_plus_pseudo,4,4,20
+Point Transformer,TLS,87,human_plus_pseudo,4,5,0
+Point Transformer,TLS,87,human_plus_pseudo,5,0,0
+Point Transformer,TLS,87,human_plus_pseudo,5,1,0
+Point Transformer,TLS,87,human_plus_pseudo,5,2,0
+Point Transformer,TLS,87,human_plus_pseudo,5,3,0
+Point Transformer,TLS,87,human_plus_pseudo,5,4,1
+Point Transformer,TLS,87,human_plus_pseudo,5,5,83
+Point Transformer,UAV_SERPENTINE,21,human_only,0,0,13
+Point Transformer,UAV_SERPENTINE,21,human_only,0,1,2
+Point Transformer,UAV_SERPENTINE,21,human_only,0,2,0
+Point Transformer,UAV_SERPENTINE,21,human_only,0,3,0
+Point Transformer,UAV_SERPENTINE,21,human_only,0,4,0
+Point Transformer,UAV_SERPENTINE,21,human_only,0,5,0
+Point Transformer,UAV_SERPENTINE,21,human_only,1,0,1
+Point Transformer,UAV_SERPENTINE,21,human_only,1,1,21
+Point Transformer,UAV_SERPENTINE,21,human_only,1,2,1
+Point Transformer,UAV_SERPENTINE,21,human_only,1,3,0
+Point Transformer,UAV_SERPENTINE,21,human_only,1,4,0
+Point Transformer,UAV_SERPENTINE,21,human_only,1,5,0
+Point Transformer,UAV_SERPENTINE,21,human_only,2,0,2
+Point Transformer,UAV_SERPENTINE,21,human_only,2,1,9
+Point Transformer,UAV_SERPENTINE,21,human_only,2,2,8
+Point Transformer,UAV_SERPENTINE,21,human_only,2,3,0
+Point Transformer,UAV_SERPENTINE,21,human_only,2,4,0
+Point Transformer,UAV_SERPENTINE,21,human_only,2,5,0
+Point Transformer,UAV_SERPENTINE,21,human_only,3,0,0
+Point Transformer,UAV_SERPENTINE,21,human_only,3,1,0
+Point Transformer,UAV_SERPENTINE,21,human_only,3,2,0
+Point Transformer,UAV_SERPENTINE,21,human_only,3,3,11
+Point Transformer,UAV_SERPENTINE,21,human_only,3,4,0
+Point Transformer,UAV_SERPENTINE,21,human_only,3,5,0
+Point Transformer,UAV_SERPENTINE,21,human_only,4,0,0
+Point Transformer,UAV_SERPENTINE,21,human_only,4,1,0
+Point Transformer,UAV_SERPENTINE,21,human_only,4,2,0
+Point Transformer,UAV_SERPENTINE,21,human_only,4,3,0
+Point Transformer,UAV_SERPENTINE,21,human_only,4,4,19
+Point Transformer,UAV_SERPENTINE,21,human_only,4,5,2
+Point Transformer,UAV_SERPENTINE,21,human_only,5,0,0
+Point Transformer,UAV_SERPENTINE,21,human_only,5,1,0
+Point Transformer,UAV_SERPENTINE,21,human_only,5,2,0
+Point Transformer,UAV_SERPENTINE,21,human_only,5,3,1
+Point Transformer,UAV_SERPENTINE,21,human_only,5,4,2
+Point Transformer,UAV_SERPENTINE,21,human_only,5,5,81
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,0,0,15
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,0,1,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,0,2,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,0,3,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,0,4,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,0,5,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,1,0,1
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,1,1,22
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,1,2,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,1,3,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,1,4,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,1,5,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,2,0,3
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,2,1,11
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,2,2,5
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,2,3,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,2,4,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,2,5,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,3,0,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,3,1,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,3,2,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,3,3,10
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,3,4,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,3,5,1
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,4,0,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,4,1,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,4,2,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,4,3,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,4,4,9
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,4,5,12
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,5,0,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,5,1,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,5,2,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,5,3,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,5,4,0
+Point Transformer,UAV_SERPENTINE,21,human_plus_pseudo,5,5,84
+Point Transformer,UAV_SERPENTINE,42,human_only,0,0,11
+Point Transformer,UAV_SERPENTINE,42,human_only,0,1,1
+Point Transformer,UAV_SERPENTINE,42,human_only,0,2,3
+Point Transformer,UAV_SERPENTINE,42,human_only,0,3,0
+Point Transformer,UAV_SERPENTINE,42,human_only,0,4,0
+Point Transformer,UAV_SERPENTINE,42,human_only,0,5,0
+Point Transformer,UAV_SERPENTINE,42,human_only,1,0,0
+Point Transformer,UAV_SERPENTINE,42,human_only,1,1,8
+Point Transformer,UAV_SERPENTINE,42,human_only,1,2,15
+Point Transformer,UAV_SERPENTINE,42,human_only,1,3,0
+Point Transformer,UAV_SERPENTINE,42,human_only,1,4,0
+Point Transformer,UAV_SERPENTINE,42,human_only,1,5,0
+Point Transformer,UAV_SERPENTINE,42,human_only,2,0,3
+Point Transformer,UAV_SERPENTINE,42,human_only,2,1,2
+Point Transformer,UAV_SERPENTINE,42,human_only,2,2,14
+Point Transformer,UAV_SERPENTINE,42,human_only,2,3,0
+Point Transformer,UAV_SERPENTINE,42,human_only,2,4,0
+Point Transformer,UAV_SERPENTINE,42,human_only,2,5,0
+Point Transformer,UAV_SERPENTINE,42,human_only,3,0,0
+Point Transformer,UAV_SERPENTINE,42,human_only,3,1,0
+Point Transformer,UAV_SERPENTINE,42,human_only,3,2,0
+Point Transformer,UAV_SERPENTINE,42,human_only,3,3,11
+Point Transformer,UAV_SERPENTINE,42,human_only,3,4,0
+Point Transformer,UAV_SERPENTINE,42,human_only,3,5,0
+Point Transformer,UAV_SERPENTINE,42,human_only,4,0,0
+Point Transformer,UAV_SERPENTINE,42,human_only,4,1,0
+Point Transformer,UAV_SERPENTINE,42,human_only,4,2,1
+Point Transformer,UAV_SERPENTINE,42,human_only,4,3,1
+Point Transformer,UAV_SERPENTINE,42,human_only,4,4,17
+Point Transformer,UAV_SERPENTINE,42,human_only,4,5,2
+Point Transformer,UAV_SERPENTINE,42,human_only,5,0,0
+Point Transformer,UAV_SERPENTINE,42,human_only,5,1,0
+Point Transformer,UAV_SERPENTINE,42,human_only,5,2,0
+Point Transformer,UAV_SERPENTINE,42,human_only,5,3,0
+Point Transformer,UAV_SERPENTINE,42,human_only,5,4,1
+Point Transformer,UAV_SERPENTINE,42,human_only,5,5,83
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,0,0,14
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,0,1,1
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,0,2,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,0,3,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,0,4,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,0,5,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,1,0,1
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,1,1,18
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,1,2,4
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,1,3,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,1,4,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,1,5,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,2,0,4
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,2,1,10
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,2,2,5
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,2,3,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,2,4,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,2,5,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,3,0,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,3,1,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,3,2,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,3,3,11
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,3,4,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,3,5,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,4,0,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,4,1,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,4,2,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,4,3,1
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,4,4,18
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,4,5,2
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,5,0,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,5,1,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,5,2,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,5,3,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,5,4,0
+Point Transformer,UAV_SERPENTINE,42,human_plus_pseudo,5,5,84
+Point Transformer,UAV_SERPENTINE,87,human_only,0,0,15
+Point Transformer,UAV_SERPENTINE,87,human_only,0,1,0
+Point Transformer,UAV_SERPENTINE,87,human_only,0,2,0
+Point Transformer,UAV_SERPENTINE,87,human_only,0,3,0
+Point Transformer,UAV_SERPENTINE,87,human_only,0,4,0
+Point Transformer,UAV_SERPENTINE,87,human_only,0,5,0
+Point Transformer,UAV_SERPENTINE,87,human_only,1,0,2
+Point Transformer,UAV_SERPENTINE,87,human_only,1,1,15
+Point Transformer,UAV_SERPENTINE,87,human_only,1,2,6
+Point Transformer,UAV_SERPENTINE,87,human_only,1,3,0
+Point Transformer,UAV_SERPENTINE,87,human_only,1,4,0
+Point Transformer,UAV_SERPENTINE,87,human_only,1,5,0
+Point Transformer,UAV_SERPENTINE,87,human_only,2,0,3
+Point Transformer,UAV_SERPENTINE,87,human_only,2,1,4
+Point Transformer,UAV_SERPENTINE,87,human_only,2,2,12
+Point Transformer,UAV_SERPENTINE,87,human_only,2,3,0
+Point Transformer,UAV_SERPENTINE,87,human_only,2,4,0
+Point Transformer,UAV_SERPENTINE,87,human_only,2,5,0
+Point Transformer,UAV_SERPENTINE,87,human_only,3,0,0
+Point Transformer,UAV_SERPENTINE,87,human_only,3,1,0
+Point Transformer,UAV_SERPENTINE,87,human_only,3,2,0
+Point Transformer,UAV_SERPENTINE,87,human_only,3,3,11
+Point Transformer,UAV_SERPENTINE,87,human_only,3,4,0
+Point Transformer,UAV_SERPENTINE,87,human_only,3,5,0
+Point Transformer,UAV_SERPENTINE,87,human_only,4,0,0
+Point Transformer,UAV_SERPENTINE,87,human_only,4,1,0
+Point Transformer,UAV_SERPENTINE,87,human_only,4,2,0
+Point Transformer,UAV_SERPENTINE,87,human_only,4,3,0
+Point Transformer,UAV_SERPENTINE,87,human_only,4,4,19
+Point Transformer,UAV_SERPENTINE,87,human_only,4,5,2
+Point Transformer,UAV_SERPENTINE,87,human_only,5,0,0
+Point Transformer,UAV_SERPENTINE,87,human_only,5,1,0
+Point Transformer,UAV_SERPENTINE,87,human_only,5,2,0
+Point Transformer,UAV_SERPENTINE,87,human_only,5,3,0
+Point Transformer,UAV_SERPENTINE,87,human_only,5,4,1
+Point Transformer,UAV_SERPENTINE,87,human_only,5,5,83
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,0,0,15
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,0,1,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,0,2,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,0,3,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,0,4,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,0,5,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,1,0,3
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,1,1,13
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,1,2,7
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,1,3,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,1,4,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,1,5,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,2,0,4
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,2,1,5
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,2,2,9
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,2,3,1
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,2,4,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,2,5,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,3,0,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,3,1,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,3,2,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,3,3,9
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,3,4,2
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,3,5,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,4,0,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,4,1,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,4,2,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,4,3,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,4,4,20
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,4,5,1
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,5,0,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,5,1,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,5,2,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,5,3,0
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,5,4,1
+Point Transformer,UAV_SERPENTINE,87,human_plus_pseudo,5,5,83
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,0,0,13
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,0,1,2
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,0,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,0,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,0,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,0,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,1,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,1,1,19
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,1,2,3
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,1,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,1,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,1,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,2,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,2,1,10
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,2,2,8
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,2,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,2,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,2,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,3,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,3,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,3,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,3,3,11
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,3,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,3,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,4,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,4,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,4,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,4,3,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,4,4,20
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,4,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,5,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,5,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,5,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,5,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,5,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_only,5,5,84
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,0,13
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,1,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,2,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,1,19
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,2,3
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,1,5
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,2,13
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,1,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,2,4
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,3,4
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,4,2
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,4,21
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,2,1
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,4,6
+Point Transformer,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,5,77
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,0,0,13
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,0,1,2
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,0,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,0,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,0,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,0,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,1,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,1,1,22
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,1,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,1,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,1,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,1,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,2,0,2
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,2,1,10
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,2,2,7
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,2,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,2,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,2,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,3,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,3,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,3,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,3,3,10
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,3,4,1
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,3,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,4,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,4,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,4,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,4,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,4,4,21
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,4,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,5,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,5,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,5,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,5,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,5,4,1
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_only,5,5,83
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,0,12
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,1,3
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,1,23
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,0,2
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,1,11
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,2,6
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,3,11
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,4,20
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,5,1
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,5,84
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,0,0,14
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,0,1,1
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,0,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,0,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,0,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,0,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,1,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,1,1,17
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,1,2,5
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,1,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,1,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,1,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,2,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,2,1,9
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,2,2,9
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,2,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,2,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,2,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,3,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,3,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,3,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,3,3,11
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,3,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,3,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,4,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,4,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,4,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,4,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,4,4,21
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,4,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,5,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,5,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,5,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,5,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,5,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_only,5,5,84
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,0,14
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,1,1
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,1,14
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,2,9
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,0,1
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,1,9
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,2,9
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,3,11
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,5,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,4,20
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,5,1
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,0,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,1,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,2,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,3,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,4,0
+Point Transformer,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,5,84
+DGCNN,TLS,21,human_only,0,0,11
+DGCNN,TLS,21,human_only,0,1,3
+DGCNN,TLS,21,human_only,0,2,1
+DGCNN,TLS,21,human_only,0,3,0
+DGCNN,TLS,21,human_only,0,4,0
+DGCNN,TLS,21,human_only,0,5,0
+DGCNN,TLS,21,human_only,1,0,1
+DGCNN,TLS,21,human_only,1,1,19
+DGCNN,TLS,21,human_only,1,2,2
+DGCNN,TLS,21,human_only,1,3,1
+DGCNN,TLS,21,human_only,1,4,0
+DGCNN,TLS,21,human_only,1,5,0
+DGCNN,TLS,21,human_only,2,0,2
+DGCNN,TLS,21,human_only,2,1,11
+DGCNN,TLS,21,human_only,2,2,6
+DGCNN,TLS,21,human_only,2,3,0
+DGCNN,TLS,21,human_only,2,4,0
+DGCNN,TLS,21,human_only,2,5,0
+DGCNN,TLS,21,human_only,3,0,0
+DGCNN,TLS,21,human_only,3,1,0
+DGCNN,TLS,21,human_only,3,2,0
+DGCNN,TLS,21,human_only,3,3,11
+DGCNN,TLS,21,human_only,3,4,0
+DGCNN,TLS,21,human_only,3,5,0
+DGCNN,TLS,21,human_only,4,0,0
+DGCNN,TLS,21,human_only,4,1,0
+DGCNN,TLS,21,human_only,4,2,0
+DGCNN,TLS,21,human_only,4,3,4
+DGCNN,TLS,21,human_only,4,4,17
+DGCNN,TLS,21,human_only,4,5,0
+DGCNN,TLS,21,human_only,5,0,0
+DGCNN,TLS,21,human_only,5,1,0
+DGCNN,TLS,21,human_only,5,2,0
+DGCNN,TLS,21,human_only,5,3,0
+DGCNN,TLS,21,human_only,5,4,1
+DGCNN,TLS,21,human_only,5,5,83
+DGCNN,TLS,21,human_plus_pseudo,0,0,13
+DGCNN,TLS,21,human_plus_pseudo,0,1,2
+DGCNN,TLS,21,human_plus_pseudo,0,2,0
+DGCNN,TLS,21,human_plus_pseudo,0,3,0
+DGCNN,TLS,21,human_plus_pseudo,0,4,0
+DGCNN,TLS,21,human_plus_pseudo,0,5,0
+DGCNN,TLS,21,human_plus_pseudo,1,0,2
+DGCNN,TLS,21,human_plus_pseudo,1,1,16
+DGCNN,TLS,21,human_plus_pseudo,1,2,5
+DGCNN,TLS,21,human_plus_pseudo,1,3,0
+DGCNN,TLS,21,human_plus_pseudo,1,4,0
+DGCNN,TLS,21,human_plus_pseudo,1,5,0
+DGCNN,TLS,21,human_plus_pseudo,2,0,2
+DGCNN,TLS,21,human_plus_pseudo,2,1,10
+DGCNN,TLS,21,human_plus_pseudo,2,2,7
+DGCNN,TLS,21,human_plus_pseudo,2,3,0
+DGCNN,TLS,21,human_plus_pseudo,2,4,0
+DGCNN,TLS,21,human_plus_pseudo,2,5,0
+DGCNN,TLS,21,human_plus_pseudo,3,0,0
+DGCNN,TLS,21,human_plus_pseudo,3,1,0
+DGCNN,TLS,21,human_plus_pseudo,3,2,0
+DGCNN,TLS,21,human_plus_pseudo,3,3,11
+DGCNN,TLS,21,human_plus_pseudo,3,4,0
+DGCNN,TLS,21,human_plus_pseudo,3,5,0
+DGCNN,TLS,21,human_plus_pseudo,4,0,0
+DGCNN,TLS,21,human_plus_pseudo,4,1,0
+DGCNN,TLS,21,human_plus_pseudo,4,2,0
+DGCNN,TLS,21,human_plus_pseudo,4,3,2
+DGCNN,TLS,21,human_plus_pseudo,4,4,19
+DGCNN,TLS,21,human_plus_pseudo,4,5,0
+DGCNN,TLS,21,human_plus_pseudo,5,0,0
+DGCNN,TLS,21,human_plus_pseudo,5,1,0
+DGCNN,TLS,21,human_plus_pseudo,5,2,0
+DGCNN,TLS,21,human_plus_pseudo,5,3,0
+DGCNN,TLS,21,human_plus_pseudo,5,4,1
+DGCNN,TLS,21,human_plus_pseudo,5,5,83
+DGCNN,TLS,42,human_only,0,0,14
+DGCNN,TLS,42,human_only,0,1,0
+DGCNN,TLS,42,human_only,0,2,1
+DGCNN,TLS,42,human_only,0,3,0
+DGCNN,TLS,42,human_only,0,4,0
+DGCNN,TLS,42,human_only,0,5,0
+DGCNN,TLS,42,human_only,1,0,1
+DGCNN,TLS,42,human_only,1,1,12
+DGCNN,TLS,42,human_only,1,2,10
+DGCNN,TLS,42,human_only,1,3,0
+DGCNN,TLS,42,human_only,1,4,0
+DGCNN,TLS,42,human_only,1,5,0
+DGCNN,TLS,42,human_only,2,0,2
+DGCNN,TLS,42,human_only,2,1,5
+DGCNN,TLS,42,human_only,2,2,12
+DGCNN,TLS,42,human_only,2,3,0
+DGCNN,TLS,42,human_only,2,4,0
+DGCNN,TLS,42,human_only,2,5,0
+DGCNN,TLS,42,human_only,3,0,0
+DGCNN,TLS,42,human_only,3,1,0
+DGCNN,TLS,42,human_only,3,2,0
+DGCNN,TLS,42,human_only,3,3,11
+DGCNN,TLS,42,human_only,3,4,0
+DGCNN,TLS,42,human_only,3,5,0
+DGCNN,TLS,42,human_only,4,0,0
+DGCNN,TLS,42,human_only,4,1,0
+DGCNN,TLS,42,human_only,4,2,0
+DGCNN,TLS,42,human_only,4,3,2
+DGCNN,TLS,42,human_only,4,4,19
+DGCNN,TLS,42,human_only,4,5,0
+DGCNN,TLS,42,human_only,5,0,0
+DGCNN,TLS,42,human_only,5,1,0
+DGCNN,TLS,42,human_only,5,2,0
+DGCNN,TLS,42,human_only,5,3,0
+DGCNN,TLS,42,human_only,5,4,0
+DGCNN,TLS,42,human_only,5,5,84
+DGCNN,TLS,42,human_plus_pseudo,0,0,13
+DGCNN,TLS,42,human_plus_pseudo,0,1,2
+DGCNN,TLS,42,human_plus_pseudo,0,2,0
+DGCNN,TLS,42,human_plus_pseudo,0,3,0
+DGCNN,TLS,42,human_plus_pseudo,0,4,0
+DGCNN,TLS,42,human_plus_pseudo,0,5,0
+DGCNN,TLS,42,human_plus_pseudo,1,0,1
+DGCNN,TLS,42,human_plus_pseudo,1,1,20
+DGCNN,TLS,42,human_plus_pseudo,1,2,2
+DGCNN,TLS,42,human_plus_pseudo,1,3,0
+DGCNN,TLS,42,human_plus_pseudo,1,4,0
+DGCNN,TLS,42,human_plus_pseudo,1,5,0
+DGCNN,TLS,42,human_plus_pseudo,2,0,1
+DGCNN,TLS,42,human_plus_pseudo,2,1,6
+DGCNN,TLS,42,human_plus_pseudo,2,2,12
+DGCNN,TLS,42,human_plus_pseudo,2,3,0
+DGCNN,TLS,42,human_plus_pseudo,2,4,0
+DGCNN,TLS,42,human_plus_pseudo,2,5,0
+DGCNN,TLS,42,human_plus_pseudo,3,0,0
+DGCNN,TLS,42,human_plus_pseudo,3,1,0
+DGCNN,TLS,42,human_plus_pseudo,3,2,0
+DGCNN,TLS,42,human_plus_pseudo,3,3,11
+DGCNN,TLS,42,human_plus_pseudo,3,4,0
+DGCNN,TLS,42,human_plus_pseudo,3,5,0
+DGCNN,TLS,42,human_plus_pseudo,4,0,0
+DGCNN,TLS,42,human_plus_pseudo,4,1,0
+DGCNN,TLS,42,human_plus_pseudo,4,2,0
+DGCNN,TLS,42,human_plus_pseudo,4,3,2
+DGCNN,TLS,42,human_plus_pseudo,4,4,18
+DGCNN,TLS,42,human_plus_pseudo,4,5,1
+DGCNN,TLS,42,human_plus_pseudo,5,0,0
+DGCNN,TLS,42,human_plus_pseudo,5,1,0
+DGCNN,TLS,42,human_plus_pseudo,5,2,0
+DGCNN,TLS,42,human_plus_pseudo,5,3,0
+DGCNN,TLS,42,human_plus_pseudo,5,4,0
+DGCNN,TLS,42,human_plus_pseudo,5,5,84
+DGCNN,TLS,87,human_only,0,0,13
+DGCNN,TLS,87,human_only,0,1,0
+DGCNN,TLS,87,human_only,0,2,2
+DGCNN,TLS,87,human_only,0,3,0
+DGCNN,TLS,87,human_only,0,4,0
+DGCNN,TLS,87,human_only,0,5,0
+DGCNN,TLS,87,human_only,1,0,2
+DGCNN,TLS,87,human_only,1,1,1
+DGCNN,TLS,87,human_only,1,2,20
+DGCNN,TLS,87,human_only,1,3,0
+DGCNN,TLS,87,human_only,1,4,0
+DGCNN,TLS,87,human_only,1,5,0
+DGCNN,TLS,87,human_only,2,0,2
+DGCNN,TLS,87,human_only,2,1,1
+DGCNN,TLS,87,human_only,2,2,16
+DGCNN,TLS,87,human_only,2,3,0
+DGCNN,TLS,87,human_only,2,4,0
+DGCNN,TLS,87,human_only,2,5,0
+DGCNN,TLS,87,human_only,3,0,0
+DGCNN,TLS,87,human_only,3,1,0
+DGCNN,TLS,87,human_only,3,2,1
+DGCNN,TLS,87,human_only,3,3,10
+DGCNN,TLS,87,human_only,3,4,0
+DGCNN,TLS,87,human_only,3,5,0
+DGCNN,TLS,87,human_only,4,0,0
+DGCNN,TLS,87,human_only,4,1,0
+DGCNN,TLS,87,human_only,4,2,0
+DGCNN,TLS,87,human_only,4,3,0
+DGCNN,TLS,87,human_only,4,4,19
+DGCNN,TLS,87,human_only,4,5,2
+DGCNN,TLS,87,human_only,5,0,0
+DGCNN,TLS,87,human_only,5,1,0
+DGCNN,TLS,87,human_only,5,2,0
+DGCNN,TLS,87,human_only,5,3,0
+DGCNN,TLS,87,human_only,5,4,0
+DGCNN,TLS,87,human_only,5,5,84
+DGCNN,TLS,87,human_plus_pseudo,0,0,14
+DGCNN,TLS,87,human_plus_pseudo,0,1,1
+DGCNN,TLS,87,human_plus_pseudo,0,2,0
+DGCNN,TLS,87,human_plus_pseudo,0,3,0
+DGCNN,TLS,87,human_plus_pseudo,0,4,0
+DGCNN,TLS,87,human_plus_pseudo,0,5,0
+DGCNN,TLS,87,human_plus_pseudo,1,0,1
+DGCNN,TLS,87,human_plus_pseudo,1,1,19
+DGCNN,TLS,87,human_plus_pseudo,1,2,3
+DGCNN,TLS,87,human_plus_pseudo,1,3,0
+DGCNN,TLS,87,human_plus_pseudo,1,4,0
+DGCNN,TLS,87,human_plus_pseudo,1,5,0
+DGCNN,TLS,87,human_plus_pseudo,2,0,2
+DGCNN,TLS,87,human_plus_pseudo,2,1,11
+DGCNN,TLS,87,human_plus_pseudo,2,2,6
+DGCNN,TLS,87,human_plus_pseudo,2,3,0
+DGCNN,TLS,87,human_plus_pseudo,2,4,0
+DGCNN,TLS,87,human_plus_pseudo,2,5,0
+DGCNN,TLS,87,human_plus_pseudo,3,0,0
+DGCNN,TLS,87,human_plus_pseudo,3,1,0
+DGCNN,TLS,87,human_plus_pseudo,3,2,0
+DGCNN,TLS,87,human_plus_pseudo,3,3,11
+DGCNN,TLS,87,human_plus_pseudo,3,4,0
+DGCNN,TLS,87,human_plus_pseudo,3,5,0
+DGCNN,TLS,87,human_plus_pseudo,4,0,0
+DGCNN,TLS,87,human_plus_pseudo,4,1,0
+DGCNN,TLS,87,human_plus_pseudo,4,2,0
+DGCNN,TLS,87,human_plus_pseudo,4,3,1
+DGCNN,TLS,87,human_plus_pseudo,4,4,20
+DGCNN,TLS,87,human_plus_pseudo,4,5,0
+DGCNN,TLS,87,human_plus_pseudo,5,0,0
+DGCNN,TLS,87,human_plus_pseudo,5,1,0
+DGCNN,TLS,87,human_plus_pseudo,5,2,0
+DGCNN,TLS,87,human_plus_pseudo,5,3,0
+DGCNN,TLS,87,human_plus_pseudo,5,4,1
+DGCNN,TLS,87,human_plus_pseudo,5,5,83
+DGCNN,UAV_SERPENTINE,21,human_only,0,0,14
+DGCNN,UAV_SERPENTINE,21,human_only,0,1,1
+DGCNN,UAV_SERPENTINE,21,human_only,0,2,0
+DGCNN,UAV_SERPENTINE,21,human_only,0,3,0
+DGCNN,UAV_SERPENTINE,21,human_only,0,4,0
+DGCNN,UAV_SERPENTINE,21,human_only,0,5,0
+DGCNN,UAV_SERPENTINE,21,human_only,1,0,1
+DGCNN,UAV_SERPENTINE,21,human_only,1,1,21
+DGCNN,UAV_SERPENTINE,21,human_only,1,2,1
+DGCNN,UAV_SERPENTINE,21,human_only,1,3,0
+DGCNN,UAV_SERPENTINE,21,human_only,1,4,0
+DGCNN,UAV_SERPENTINE,21,human_only,1,5,0
+DGCNN,UAV_SERPENTINE,21,human_only,2,0,0
+DGCNN,UAV_SERPENTINE,21,human_only,2,1,10
+DGCNN,UAV_SERPENTINE,21,human_only,2,2,8
+DGCNN,UAV_SERPENTINE,21,human_only,2,3,0
+DGCNN,UAV_SERPENTINE,21,human_only,2,4,1
+DGCNN,UAV_SERPENTINE,21,human_only,2,5,0
+DGCNN,UAV_SERPENTINE,21,human_only,3,0,0
+DGCNN,UAV_SERPENTINE,21,human_only,3,1,0
+DGCNN,UAV_SERPENTINE,21,human_only,3,2,0
+DGCNN,UAV_SERPENTINE,21,human_only,3,3,11
+DGCNN,UAV_SERPENTINE,21,human_only,3,4,0
+DGCNN,UAV_SERPENTINE,21,human_only,3,5,0
+DGCNN,UAV_SERPENTINE,21,human_only,4,0,0
+DGCNN,UAV_SERPENTINE,21,human_only,4,1,0
+DGCNN,UAV_SERPENTINE,21,human_only,4,2,0
+DGCNN,UAV_SERPENTINE,21,human_only,4,3,3
+DGCNN,UAV_SERPENTINE,21,human_only,4,4,15
+DGCNN,UAV_SERPENTINE,21,human_only,4,5,3
+DGCNN,UAV_SERPENTINE,21,human_only,5,0,0
+DGCNN,UAV_SERPENTINE,21,human_only,5,1,0
+DGCNN,UAV_SERPENTINE,21,human_only,5,2,0
+DGCNN,UAV_SERPENTINE,21,human_only,5,3,0
+DGCNN,UAV_SERPENTINE,21,human_only,5,4,2
+DGCNN,UAV_SERPENTINE,21,human_only,5,5,82
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,0,0,11
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,0,1,3
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,0,2,1
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,0,3,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,0,4,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,0,5,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,1,0,1
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,1,1,21
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,1,2,1
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,1,3,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,1,4,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,1,5,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,2,0,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,2,1,13
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,2,2,6
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,2,3,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,2,4,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,2,5,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,3,0,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,3,1,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,3,2,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,3,3,11
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,3,4,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,3,5,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,4,0,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,4,1,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,4,2,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,4,3,2
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,4,4,16
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,4,5,3
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,5,0,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,5,1,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,5,2,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,5,3,0
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,5,4,1
+DGCNN,UAV_SERPENTINE,21,human_plus_pseudo,5,5,83
+DGCNN,UAV_SERPENTINE,42,human_only,0,0,14
+DGCNN,UAV_SERPENTINE,42,human_only,0,1,1
+DGCNN,UAV_SERPENTINE,42,human_only,0,2,0
+DGCNN,UAV_SERPENTINE,42,human_only,0,3,0
+DGCNN,UAV_SERPENTINE,42,human_only,0,4,0
+DGCNN,UAV_SERPENTINE,42,human_only,0,5,0
+DGCNN,UAV_SERPENTINE,42,human_only,1,0,1
+DGCNN,UAV_SERPENTINE,42,human_only,1,1,20
+DGCNN,UAV_SERPENTINE,42,human_only,1,2,2
+DGCNN,UAV_SERPENTINE,42,human_only,1,3,0
+DGCNN,UAV_SERPENTINE,42,human_only,1,4,0
+DGCNN,UAV_SERPENTINE,42,human_only,1,5,0
+DGCNN,UAV_SERPENTINE,42,human_only,2,0,2
+DGCNN,UAV_SERPENTINE,42,human_only,2,1,12
+DGCNN,UAV_SERPENTINE,42,human_only,2,2,5
+DGCNN,UAV_SERPENTINE,42,human_only,2,3,0
+DGCNN,UAV_SERPENTINE,42,human_only,2,4,0
+DGCNN,UAV_SERPENTINE,42,human_only,2,5,0
+DGCNN,UAV_SERPENTINE,42,human_only,3,0,0
+DGCNN,UAV_SERPENTINE,42,human_only,3,1,0
+DGCNN,UAV_SERPENTINE,42,human_only,3,2,0
+DGCNN,UAV_SERPENTINE,42,human_only,3,3,11
+DGCNN,UAV_SERPENTINE,42,human_only,3,4,0
+DGCNN,UAV_SERPENTINE,42,human_only,3,5,0
+DGCNN,UAV_SERPENTINE,42,human_only,4,0,0
+DGCNN,UAV_SERPENTINE,42,human_only,4,1,0
+DGCNN,UAV_SERPENTINE,42,human_only,4,2,0
+DGCNN,UAV_SERPENTINE,42,human_only,4,3,2
+DGCNN,UAV_SERPENTINE,42,human_only,4,4,16
+DGCNN,UAV_SERPENTINE,42,human_only,4,5,3
+DGCNN,UAV_SERPENTINE,42,human_only,5,0,0
+DGCNN,UAV_SERPENTINE,42,human_only,5,1,0
+DGCNN,UAV_SERPENTINE,42,human_only,5,2,0
+DGCNN,UAV_SERPENTINE,42,human_only,5,3,0
+DGCNN,UAV_SERPENTINE,42,human_only,5,4,0
+DGCNN,UAV_SERPENTINE,42,human_only,5,5,84
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,0,0,12
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,0,1,3
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,0,2,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,0,3,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,0,4,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,0,5,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,1,0,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,1,1,22
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,1,2,1
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,1,3,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,1,4,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,1,5,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,2,0,1
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,2,1,13
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,2,2,4
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,2,3,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,2,4,1
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,2,5,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,3,0,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,3,1,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,3,2,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,3,3,11
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,3,4,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,3,5,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,4,0,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,4,1,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,4,2,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,4,3,1
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,4,4,20
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,4,5,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,5,0,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,5,1,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,5,2,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,5,3,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,5,4,0
+DGCNN,UAV_SERPENTINE,42,human_plus_pseudo,5,5,84
+DGCNN,UAV_SERPENTINE,87,human_only,0,0,15
+DGCNN,UAV_SERPENTINE,87,human_only,0,1,0
+DGCNN,UAV_SERPENTINE,87,human_only,0,2,0
+DGCNN,UAV_SERPENTINE,87,human_only,0,3,0
+DGCNN,UAV_SERPENTINE,87,human_only,0,4,0
+DGCNN,UAV_SERPENTINE,87,human_only,0,5,0
+DGCNN,UAV_SERPENTINE,87,human_only,1,0,1
+DGCNN,UAV_SERPENTINE,87,human_only,1,1,20
+DGCNN,UAV_SERPENTINE,87,human_only,1,2,2
+DGCNN,UAV_SERPENTINE,87,human_only,1,3,0
+DGCNN,UAV_SERPENTINE,87,human_only,1,4,0
+DGCNN,UAV_SERPENTINE,87,human_only,1,5,0
+DGCNN,UAV_SERPENTINE,87,human_only,2,0,2
+DGCNN,UAV_SERPENTINE,87,human_only,2,1,15
+DGCNN,UAV_SERPENTINE,87,human_only,2,2,1
+DGCNN,UAV_SERPENTINE,87,human_only,2,3,0
+DGCNN,UAV_SERPENTINE,87,human_only,2,4,1
+DGCNN,UAV_SERPENTINE,87,human_only,2,5,0
+DGCNN,UAV_SERPENTINE,87,human_only,3,0,0
+DGCNN,UAV_SERPENTINE,87,human_only,3,1,0
+DGCNN,UAV_SERPENTINE,87,human_only,3,2,0
+DGCNN,UAV_SERPENTINE,87,human_only,3,3,11
+DGCNN,UAV_SERPENTINE,87,human_only,3,4,0
+DGCNN,UAV_SERPENTINE,87,human_only,3,5,0
+DGCNN,UAV_SERPENTINE,87,human_only,4,0,0
+DGCNN,UAV_SERPENTINE,87,human_only,4,1,0
+DGCNN,UAV_SERPENTINE,87,human_only,4,2,0
+DGCNN,UAV_SERPENTINE,87,human_only,4,3,0
+DGCNN,UAV_SERPENTINE,87,human_only,4,4,20
+DGCNN,UAV_SERPENTINE,87,human_only,4,5,1
+DGCNN,UAV_SERPENTINE,87,human_only,5,0,0
+DGCNN,UAV_SERPENTINE,87,human_only,5,1,0
+DGCNN,UAV_SERPENTINE,87,human_only,5,2,0
+DGCNN,UAV_SERPENTINE,87,human_only,5,3,0
+DGCNN,UAV_SERPENTINE,87,human_only,5,4,0
+DGCNN,UAV_SERPENTINE,87,human_only,5,5,84
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,0,0,14
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,0,1,1
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,0,2,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,0,3,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,0,4,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,0,5,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,1,0,1
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,1,1,20
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,1,2,2
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,1,3,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,1,4,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,1,5,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,2,0,2
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,2,1,10
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,2,2,7
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,2,3,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,2,4,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,2,5,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,3,0,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,3,1,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,3,2,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,3,3,10
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,3,4,1
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,3,5,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,4,0,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,4,1,1
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,4,2,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,4,3,1
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,4,4,19
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,4,5,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,5,0,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,5,1,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,5,2,0
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,5,3,2
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,5,4,1
+DGCNN,UAV_SERPENTINE,87,human_plus_pseudo,5,5,81
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,0,0,13
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,0,1,2
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,0,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,0,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,0,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,0,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,1,0,2
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,1,1,20
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,1,2,1
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,1,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,1,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,1,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,2,0,1
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,2,1,17
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,2,2,1
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,2,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,2,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,2,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,3,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,3,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,3,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,3,3,11
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,3,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,3,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,4,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,4,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,4,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,4,3,1
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,4,4,20
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,4,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,5,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,5,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,5,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,5,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,5,4,1
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_only,5,5,83
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,0,15
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,0,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,0,1
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,1,17
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,2,5
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,1,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,0,2
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,1,2
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,2,15
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,2,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,3,11
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,3,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,2,1
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,4,20
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,4,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,21,human_plus_pseudo,5,5,84
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,0,0,14
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,0,1,1
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,0,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,0,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,0,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,0,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,1,0,2
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,1,1,13
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,1,2,8
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,1,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,1,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,1,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,2,0,3
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,2,1,5
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,2,2,11
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,2,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,2,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,2,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,3,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,3,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,3,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,3,3,11
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,3,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,3,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,4,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,4,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,4,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,4,3,1
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,4,4,19
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,4,5,1
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,5,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,5,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,5,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,5,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,5,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_only,5,5,84
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,0,14
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,2,1
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,0,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,0,2
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,1,19
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,2,2
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,1,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,0,3
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,1,11
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,2,5
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,2,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,3,11
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,3,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,3,1
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,4,20
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,4,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,42,human_plus_pseudo,5,5,84
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,0,0,12
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,0,1,2
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,0,2,1
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,0,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,0,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,0,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,1,0,2
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,1,1,6
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,1,2,15
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,1,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,1,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,1,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,2,0,2
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,2,1,1
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,2,2,16
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,2,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,2,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,2,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,3,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,3,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,3,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,3,3,11
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,3,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,3,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,4,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,4,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,4,2,1
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,4,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,4,4,20
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,4,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,5,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,5,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,5,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,5,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,5,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_only,5,5,84
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,0,13
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,1,1
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,2,1
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,0,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,0,2
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,1,19
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,2,2
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,1,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,0,1
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,1,12
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,2,6
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,2,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,3,11
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,3,5,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,4,20
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,4,5,1
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,0,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,1,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,2,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,3,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,4,0
+DGCNN,UAV_SERPENTINE_ORBIT,87,human_plus_pseudo,5,5,84

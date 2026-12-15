@@ -1,7 +1,7 @@
 # From complete geometry to partial scans
 
 **Six-grade collapse appearance classification in one simulated building family**  
-Cheng-Jen Hou and Tsung-Chin Hou · **v1.0.0-rc.3** · [Zenodo dataset](https://doi.org/10.5281/zenodo.25219289) · [Citation](CITATION.cff)
+Cheng-Jen Hou and Tsung-Chin Hou · **v1.0.0-rc.3** · [Zenodo dataset](https://doi.org/10.5281/zenodo.25219289) · [Citation](CITATION.cff) · [Downloads and version history](downloads/README.md)
 
 [Compare two buildings](preview/cases.md) · [Explore all 15 settings](preview/results.md) · [Browse predictions](preview/records/) · [Open the 50-file index](preview/index.md)
 
@@ -35,7 +35,7 @@ H uses human labels. H+U adds [2,585 candidates](package/candidate_pool.csv), no
 
 ## Optional local verification
 
-[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/main/downloads/BCB-review-v1.0.0-rc.3.zip) · [Archive checksum](downloads/SHA256SUMS.txt) · [File checksums](package/SHA256SUMS.txt)
+[Download the 50-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/v1.0.0-rc.3/downloads/BCB-review-v1.0.0-rc.3.zip) · [Archive checksum](downloads/SHA256SUMS.txt) · [File checksums](package/SHA256SUMS.txt)
 
 In a clean Python environment, start in the extracted folder or in [package](package/) from a checkout. Use Python 3.13.9 on Windows for the closest match to the reference run.
 
@@ -50,6 +50,6 @@ Verification checks the recorded predictions, reconstructs six inputs and regene
 
 The GitHub and [Zenodo](https://doi.org/10.5281/zenodo.25219289) copies of **v1.0.0-rc.3** contain the same 50-file verification ZIP. The [package directory](package/) contains the same files in browsable form. The figures and navigation pages in this repository are derived from the research records and are separate from that ZIP.
 
-This version corrects the guide to Table 12 and Figure 14 and updates the citation and checksums. The 48 data, case, software and dependency files are unchanged from the previous archived version. Earlier ZIPs at the repository root preserve historical links.
+This version corrects the guide to Table 12 and Figure 14 and updates the citation and checksums. The 48 data, case, software and dependency files are unchanged from the previous archived version. Use **v1.0.0-rc.3** for review and citation. [Earlier packages](downloads/archive/) are retained only for traceability and may be incomplete.
 
 [Licenses and attribution](LICENSE.md)

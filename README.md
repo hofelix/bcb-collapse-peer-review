@@ -50,6 +50,6 @@ Verification checks the recorded predictions, reconstructs six inputs and regene
 
 The [package directory](package/) matches the 54-file RC.5 ZIP. The title, author list, funding information and Figure S11-1 reference have been updated. The data, analysis scripts and 22 output tables are unchanged from [RC.4 on Zenodo](https://doi.org/10.5281/zenodo.25229976). That DOI identifies RC.4 only.
 
-The National Science and Technology Council, Taiwan (NSTC 110-2625-M-006-017, 111-2625-M-006-009, 113-2625-M-006-002 and 114-2625-M-492-003) funded this research.
+The National Science and Technology Council, Taiwan (NSTC 110-2625-M-006-017, 111-2625-M-006-009, 113-2625-M-006-002, 114-2625-M-492-003 and 115-2221-E-006-130) funded this research.
 
 [Licenses and attribution](LICENSE.md)

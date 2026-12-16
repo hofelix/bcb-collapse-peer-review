@@ -4,7 +4,7 @@
 
 **Cheng-Jen Hou, Tsung-Chin Hou, and Bao-Tian Chiang**
 
-Funding was provided by the National Science and Technology Council, Taiwan (NSTC 110-2625-M-006-017, 111-2625-M-006-009, 113-2625-M-006-002 and 114-2625-M-492-003). The funder had no role in study design, data collection, analysis, interpretation, manuscript preparation or the decision to submit.
+Funding was provided by the National Science and Technology Council, Taiwan (NSTC 110-2625-M-006-017, 111-2625-M-006-009, 113-2625-M-006-002, 114-2625-M-492-003 and 115-2221-E-006-130).
 
 This package accompanies “Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification”. It supports recalculation from recorded predictions and counts, review of acquisition baselines and inspection of two examples. It does not contain the manuscript.
 

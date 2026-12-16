@@ -29,7 +29,7 @@ Test scores per seed | [test_seed.csv](../package/tables/test_seed.csv) | 90
 S11-1 · Grade distribution | [s11_1_distribution.csv](../package/tables/s11_1_distribution.csv) | 3
 S11-2 · Direction by building | [s11_2_direction.csv](../package/tables/s11_2_direction.csv) | 8
 S11-3 · Paired changes | [s11_3_paired.csv](../package/tables/s11_3_paired.csv) | 6
-S11-4 · Transitions including totals | [s11_4_transitions.csv](../package/tables/s11_4_transitions.csv) | 6
+Figure S11-1 · Transitions including totals | [s11_4_transitions.csv](../package/tables/s11_4_transitions.csv) | 6
 
 ## 11 source and supporting tables
 

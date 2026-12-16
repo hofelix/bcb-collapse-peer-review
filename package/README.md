@@ -1,8 +1,12 @@
-# Six-grade collapse classification from partial point clouds
+# Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification
 
-**v1.0.0-rc.4** · [Zenodo](https://doi.org/10.5281/zenodo.25229976) · [GitHub evidence guide](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.4)
+**v1.0.0-rc.5** · [Zenodo](https://doi.org/10.5281/zenodo.25266496) · [GitHub evidence guide](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.5)
 
-This package accompanies “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. It supports recalculation from recorded predictions and counts, review of acquisition baselines and inspection of two examples. It does not contain the manuscript.
+**Cheng-Jen Hou, Tsung-Chin Hou, and Bao-Tian Chiang**
+
+Funding was provided by the National Science and Technology Council, Taiwan (NSTC 110-2625-M-006-017, 111-2625-M-006-009, 113-2625-M-006-002 and 114-2625-M-492-003). The funder had no role in study design, data collection, analysis, interpretation, manuscript preparation or the decision to submit.
+
+This package accompanies “Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification”. It supports recalculation from recorded predictions and counts, review of acquisition baselines and inspection of two examples. It does not contain the manuscript.
 
 ## Start with a reported comparison
 
@@ -80,7 +84,7 @@ For S11, filter the held-out and test predictions separately to truth 2 and join
 - [S11-1](tables/s11_1_distribution.csv) counts predictions by grade. Divide below by errors for the share of errors below G2.
 - [S11-2](tables/s11_2_direction.csv) counts buildings with more errors below than above G2 and buildings with a strict G1 majority among errors. The v5.5 rows use the recorded rubric. The minus3 rows remove the same three buildings with the most H predictions of G0 from both arms.
 - [S11-3](tables/s11_3_paired.csv) shows recall as a proportion and the H+U minus H difference in percentage points. Matching uses case_id, model, modality and seed. Omitting one model leaves 36 pairs per building.
-- [S11-4](tables/s11_4_transitions.csv) cross-tabulates paired predictions from H (rows) to H+U (columns). Neither arm predicted G5.
+- [Figure S11-1](tables/s11_4_transitions.csv) cross-tabulates paired predictions from H (rows) to H+U (columns). Neither arm predicted G5. Divide each cell by its H row total for the figure. Among 407 H predictions of G2, 166 changed to G1 (40.8%). Among the 182 that lost a correct G2 prediction, those same 166 account for 91.21%.
 
 These post hoc comparisons use recorded predictions. They cannot establish which structural members were visible or isolate a causal mechanism.
 
@@ -101,15 +105,15 @@ Full-corpus scans, point-cloud training weights, raw rater histories, project de
 
 ## Version and reuse
 
-The previous package supplied 18 result tables. This version extends paired grading and adds four tables using the same recorded decisions. SHA256SUMS.txt covers the other 53 files in the archive.
+RC.5 updates the title, attribution, funding and supplementary figure reference. All 22 result tables, source data and analysis scripts are identical to RC.4. SHA256SUMS.txt covers the other 53 files in the archive.
 
 ### Dataset citation
 
-Hou, Cheng-Jen, and Hou, Tsung-Chin. Reproducibility package for “From complete geometry to partial scans: Traceable point clouds and six-grade collapse appearance classification within one simulated building family”. Version v1.0.0-rc.4. [Zenodo](https://doi.org/10.5281/zenodo.25229976) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review).
+C.-J. Hou, T.-C. Hou, and B.-T. Chiang. Reproducibility package for “Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification”. Version v1.0.0-rc.5. [Zenodo](https://doi.org/10.5281/zenodo.25266496) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.5).
 
 ### Data and examples
 
-All 33 CSV files and the 14 files under `cases/` are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit **Cheng-Jen Hou and Tsung-Chin Hou** for reuse of these 47 files. Include the source, link to the licence and describe any changes.
+All 33 CSV files and the 14 files under `cases/` are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit **Cheng-Jen Hou, Tsung-Chin Hou, and Bao-Tian Chiang** for reuse of these 47 files. Include the source, link to the licence and describe any changes.
 
 ### Software
 
@@ -143,6 +147,6 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 <details>
 <summary>繁體中文｜查證步驟</summary>
 
-解壓縮後進入含有 verify.py 的目錄。請在獨立 Python 環境安裝 requirements.txt 所列套件，再執行上方指令。程式核對兩案六組模型輸入，並從既有預測與統計紀錄重算 22 張結果表。無須 GPU。圖 13 至 15 的差值均為 H+U 減 H，單位為百分點。三支程式採 MIT 授權。33 個 CSV 及 cases/ 內 14 個案例檔案採 CC BY 4.0，資料再利用署名與資料集引用均依序列為 Cheng-Jen Hou 與 Tsung-Chin Hou。
+解壓縮後進入含有 verify.py 的目錄。請在獨立 Python 環境安裝 requirements.txt 所列套件，再執行上方指令。程式核對兩案六組模型輸入，並從既有預測與統計紀錄重算 22 張結果表。無須 GPU。圖 13 至 15 的差值均為 H+U 減 H，單位為百分點。三支程式採 MIT 授權。33 個 CSV 及 cases/ 內 14 個案例檔案採 CC BY 4.0，資料再利用署名與資料集引用均依序列為 Cheng-Jen Hou、Tsung-Chin Hou 與 Bao-Tian Chiang。
 
 </details>

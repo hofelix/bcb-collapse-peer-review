@@ -63,7 +63,11 @@ PointNet++ | 51.39 | 36.42 | -14.97 | 16 | 2 | 0
 
 [Download the counts and estimates for S11-3](../package/tables/s11_3_paired.csv)
 
-### S11-4 · Matched transitions
+### Figure S11-1 · Matched transitions
+
+![Paired predictions for 18 G2 buildings. Of 407 correct predictions under H, 225 remain correct and 166 change to G1 under H+U.](Figure_S11-1.png)
+
+Cells give percentages within each H row, with raw counts in parentheses. H and H+U are paired on building, classifier, survey and seed. The 810 pairs come from 18 buildings. The table below gives the counts in accessible text.
 
 Rows show H and columns show H+U. Each pair shares a building, classifier, survey and seed. Neither arm predicted G5.
 
@@ -76,8 +80,8 @@ G3 | 0 | 3 | 5 | 10 | 0 | 18
 G4 | 0 | 2 | 0 | 0 | 1 | 3
 Total | 94 | 407 | 283 | 25 | 1 | 810
 
-Of 407 correct H predictions, 225 remained correct. There were 166 G2 → G1 transitions and 52 G1 → G2 transitions. Across all transitions the correct count fell by 124. These post hoc comparisons cannot establish which components were visible or isolate a causal training effect.
+Of 407 correct H predictions, 225 remained correct. Of the 182 that changed to an incorrect prediction, 166 (91.21%) changed to G1. In the full H = G2 row, the same 166 pairs account for 40.8%. The reverse shift occurred in 52 pairs. Across all transitions the correct count fell by 124. These post hoc comparisons cannot establish which components were visible or isolate a causal training effect.
 
-[Download the counts and estimates for S11-4](../package/tables/s11_4_transitions.csv)
+[Download the counts for Figure S11-1](../package/tables/s11_4_transitions.csv)
 
 [Source metadata](../package/sources.csv) · [Held-out decisions](../package/oof_predictions.csv) · [Test decisions](../package/test_predictions.csv)

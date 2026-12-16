@@ -1,7 +1,6 @@
-# From complete geometry to partial scans
+# Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification
 
-**Six-grade collapse appearance classification in one simulated building family**  
-Cheng-Jen Hou and Tsung-Chin Hou · **v1.0.0-rc.4** · [Zenodo dataset](https://doi.org/10.5281/zenodo.25229976) · [Citation](CITATION.cff) · [Downloads and version history](downloads/README.md)
+Cheng-Jen Hou, Tsung-Chin Hou, and Bao-Tian Chiang · **v1.0.0-rc.5** · [Zenodo dataset](https://doi.org/10.5281/zenodo.25266496) · [Citation](CITATION.cff) · [Downloads and version history](downloads/README.md)
 
 [Check grading agreement and G2 errors](preview/grading-and-g2.md) · [Compare two buildings](preview/cases.md) · [Explore all 15 settings](preview/results.md) · [Browse predictions](preview/records/) · [Open the 54-file index](preview/index.md)
 
@@ -23,7 +22,7 @@ Table 12 | PointNet with serpentine UAV scans changed by **−13.93 ± 13.47** p
 Section 5.6.2, Figure 14 and Table S8-2 | PointNet with TLS changed by **+5.01 ± 11.74** percentage points. | [Three seed pairs per setting](package/tables/test_pairs.csv)
 Figure 15 | For PointNet with serpentine scans, G1 recall rose 39.13 points and G2 recall fell 50.00 points. | [Recall by grade](preview/results.md#recall-by-grade)
 Tables S10-1 and S10-2 | Cross-version and same-rater checks measure different forms of agreement. | [Agreement and both κ measures](preview/grading-and-g2.md)
-Tables S11-1 through S11-4 | Among 18 G2 test buildings, 17 had lower recall with H+U and one was unchanged. | [Error direction and 810 matched predictions](preview/grading-and-g2.md#s11-error-direction-and-paired-predictions)
+Tables S11-1 to S11-3 and Figure S11-1 | Among 18 G2 test buildings, 17 had lower recall with H+U and one was unchanged. | [Error direction and 810 matched predictions](preview/grading-and-g2.md#s11-error-direction-and-paired-predictions)
 
 H uses human labels. H+U adds [2,585 candidates](package/candidate_pool.csv), none graded G2–G4. Changes use H+U minus H within each seed. Mean ± sample SD uses training seeds 21, 42 and 87. These findings concern a single simulated family. Generalization to field scans remains untested.
 
@@ -36,7 +35,7 @@ H uses human labels. H+U adds [2,585 candidates](package/candidate_pool.csv), no
 
 ## Optional local verification
 
-[Download the 54-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/v1.0.0-rc.4/downloads/BCB-review-v1.0.0-rc.4.zip) · [Archive checksum](downloads/SHA256SUMS.txt) · [File checksums](package/SHA256SUMS.txt)
+[Download the 54-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/v1.0.0-rc.5/downloads/BCB-review-v1.0.0-rc.5.zip) · [Archive checksum](downloads/SHA256SUMS.txt) · [File checksums](package/SHA256SUMS.txt)
 
 In a clean Python environment, start in the extracted folder or in [package](package/) from a checkout. Use Python 3.13.9 on Windows for the closest match to the reference run.
 
@@ -49,8 +48,8 @@ Verification checks the recorded predictions, reconstructs six inputs and regene
 
 ## Version and reuse
 
-The GitHub and [Zenodo](https://doi.org/10.5281/zenodo.25229976) copies of **v1.0.0-rc.4** contain the same 54-file verification ZIP. The [package directory](package/) contains the same files in browsable form. The figures and navigation pages in this repository are derived from the research records and are separate from that ZIP.
+The [package directory](package/) matches the 54-file RC.5 ZIP. The title, author list, funding information and Figure S11-1 reference have been updated. The data, analysis scripts and 22 output tables are unchanged from [RC.4 on Zenodo](https://doi.org/10.5281/zenodo.25229976). That DOI identifies RC.4 only.
 
-This version adds unweighted Cohen’s κ to the paired grading results and four post hoc tables for G2 sources. All underlying predictions, grading counts and example inputs are unchanged. Use **v1.0.0-rc.4** for review and citation. [Older ZIP files](downloads/archive/) are for traceability only and may be incomplete.
+The National Science and Technology Council, Taiwan (NSTC 110-2625-M-006-017, 111-2625-M-006-009, 113-2625-M-006-002 and 114-2625-M-492-003) funded this research.
 
 [Licenses and attribution](LICENSE.md)

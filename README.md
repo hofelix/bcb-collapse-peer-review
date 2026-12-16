@@ -1,6 +1,6 @@
 # Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification
 
-Cheng-Jen Hou, Tsung-Chin Hou, and Bao-Tian Chiang · **v1.0.0-rc.5** · [Zenodo dataset](https://doi.org/10.5281/zenodo.25266496) · [Citation](CITATION.cff) · [Downloads and version history](downloads/README.md)
+Cheng-Jen Hou, Tsung-Chin Hou, and Bao-Tian Chiang · **v2.0** · [Zenodo dataset](https://doi.org/10.5281/zenodo.25267379) · [Citation](CITATION.cff) · [Downloads and version history](downloads/README.md)
 
 [Check grading agreement and G2 errors](preview/grading-and-g2.md) · [Compare two buildings](preview/cases.md) · [Explore all 15 settings](preview/results.md) · [Browse predictions](preview/records/) · [Open the 54-file index](preview/index.md)
 
@@ -35,7 +35,7 @@ H uses human labels. H+U adds [2,585 candidates](package/candidate_pool.csv), no
 
 ## Optional local verification
 
-[Download the 54-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/v1.0.0-rc.5/downloads/BCB-review-v1.0.0-rc.5.zip) · [Archive checksum](downloads/SHA256SUMS.txt) · [File checksums](package/SHA256SUMS.txt)
+[Download the 54-file verification ZIP](https://raw.githubusercontent.com/hofelix/bcb-collapse-peer-review/v2.0/downloads/BCB-v2.0.zip) · [Archive checksum](downloads/SHA256SUMS.txt) · [File checksums](package/SHA256SUMS.txt)
 
 In a clean Python environment, start in the extracted folder or in [package](package/) from a checkout. Use Python 3.13.9 on Windows for the closest match to the reference run.
 
@@ -48,7 +48,7 @@ Verification checks the recorded predictions, reconstructs six inputs and regene
 
 ## Version and reuse
 
-The [package directory](package/) matches the 54-file RC.5 ZIP. The title, author list, funding information and Figure S11-1 reference have been updated. The data, analysis scripts and 22 output tables are unchanged from [RC.4 on Zenodo](https://doi.org/10.5281/zenodo.25229976). That DOI identifies RC.4 only.
+The [package directory](package/) matches the 54-file v2.0 ZIP. This formal dataset release preserves all source data, scripts and 22 result tables from [RC.5](https://doi.org/10.5281/zenodo.25266496).
 
 The National Science and Technology Council, Taiwan (NSTC 110-2625-M-006-017, 111-2625-M-006-009, 113-2625-M-006-002, 114-2625-M-492-003 and 115-2221-E-006-130) funded this research.
 

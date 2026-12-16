@@ -1,6 +1,6 @@
 # Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification
 
-**v1.0.0-rc.5** · [Zenodo](https://doi.org/10.5281/zenodo.25266496) · [GitHub evidence guide](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.5)
+**v2.0** · [Zenodo](https://doi.org/10.5281/zenodo.25267379) · [GitHub evidence guide](https://github.com/hofelix/bcb-collapse-peer-review/tree/v2.0)
 
 **Cheng-Jen Hou, Tsung-Chin Hou, and Bao-Tian Chiang**
 
@@ -105,11 +105,11 @@ Full-corpus scans, point-cloud training weights, raw rater histories, project de
 
 ## Version and reuse
 
-RC.5 updates the title, attribution, funding and supplementary figure reference. All 22 result tables, source data and analysis scripts are identical to RC.4. SHA256SUMS.txt covers the other 53 files in the archive.
+Version v2.0 is the formal dataset release. The source data, analysis scripts and 22 result tables are unchanged from RC.5. SHA256SUMS.txt covers the other 53 files in the archive.
 
 ### Dataset citation
 
-C.-J. Hou, T.-C. Hou, and B.-T. Chiang. Reproducibility package for “Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification”. Version v1.0.0-rc.5. [Zenodo](https://doi.org/10.5281/zenodo.25266496) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review/tree/v1.0.0-rc.5).
+C.-J. Hou, T.-C. Hou, and B.-T. Chiang. Reproducibility package for “Traceable synthetic point clouds and label governance for six-grade building-collapse appearance classification”. Version v2.0. [Zenodo](https://doi.org/10.5281/zenodo.25267379) · [Project repository](https://github.com/hofelix/bcb-collapse-peer-review/tree/v2.0).
 
 ### Data and examples
 

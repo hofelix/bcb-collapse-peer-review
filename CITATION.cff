@@ -9,7 +9,7 @@ authors:
     given-names: Tsung-Chin
   - family-names: Chiang
     given-names: Bao-Tian
-version: v1.0.0-rc.5
-doi: 10.5281/zenodo.25266496
-url: https://doi.org/10.5281/zenodo.25266496
+version: v2.0
+doi: 10.5281/zenodo.25267379
+url: https://doi.org/10.5281/zenodo.25267379
 repository-code: https://github.com/hofelix/bcb-collapse-peer-review
